@@ -1,13 +1,13 @@
 :root{
-  --bg:#F7F5F0;--surf:#FFFFFF;--ink:#1B2333;--mute:#5A6272;--bar:#1F3A5F;--onbar:#FFFFFF;--acc:#2F6FB0;
-  --dram:#B45309;--wall:#ECE8DF;--line:#E2DED5;--chip:#F0EDE6;
-  --c1:#976778;--c2:#1174A3;--c3:#145248;--c4:#483482;--c5:#533F08;
+  --bg:#F6F1E7;--surf:#FFFDF8;--ink:#2B2420;--mute:#6B5E52;--bar:#425566;--onbar:#FFFFFF;--acc:#7A5A1E;--onacc:#FFFFFF;
+  --dram:#9D174D;--wall:#EDE4D3;--line:#E3E0DB;--chip:#EEECE7;
+  --c1:#702F03;--c2:#2768AB;--c3:#0F4B3F;--c4:#52317E;--c5:#756F2B;
   --fs:16px;
 }
 @media (prefers-color-scheme:dark){:root{
-  --bg:#0F1520;--surf:#1A2231;--ink:#DCE0E7;--mute:#9AA3B2;--bar:#16213A;--onbar:#DCE0E7;--acc:#7FB2E5;
-  --dram:#F5A35B;--wall:#0B111A;--line:#273145;--chip:#222C3D;
-  --c1:#F0BBCD;--c2:#159AD7;--c3:#559D90;--c4:#AFBEFE;--c5:#C6C399;
+  --bg:#1A1612;--surf:#26201A;--ink:#EFE7DC;--mute:#B0A291;--bar:#2D2C2C;--onbar:#EFE7DC;--acc:#E0B871;--onacc:#1A1612;
+  --dram:#D1688F;--wall:#14110E;--line:#3E3831;--chip:#352F28;
+  --c1:#ECA589;--c2:#28CBFB;--c3:#3DD0BF;--c4:#7787D1;--c5:#9B933D;
 }}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 *{box-sizing:border-box;min-width:0}
@@ -48,7 +48,7 @@ main.wall{background:var(--wall);padding:6px 3px 16px}
 .r1 time{font-size:12.5px;color:var(--mute)}.r1 time.un{color:var(--acc);font-weight:700}
 .r2{align-items:flex-start}
 .pv{flex:1;font-size:14.5px;color:var(--mute);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.4}
-.cnt{flex:none;min-width:22px;height:22px;border-radius:11px;background:var(--acc);color:#fff;font-size:12px;font-weight:700;display:grid;place-items:center;padding:0 6px;margin-top:2px}
+.cnt{flex:none;min-width:22px;height:22px;border-radius:11px;background:var(--acc);color:var(--onacc);font-size:12px;font-weight:700;display:grid;place-items:center;padding:0 6px;margin-top:2px}
 .lh{font-size:13px;font-weight:700;color:var(--mute);padding:14px 14px 4px}
 .foot{padding:16px;font-size:13px;color:var(--mute);text-align:center}
 .empty{padding:40px 24px;text-align:center;color:var(--mute)}
