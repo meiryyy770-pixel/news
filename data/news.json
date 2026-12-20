@@ -1,457 +1,457 @@
 {
- "updated": 1797796572571,
- "next": 1797832020000,
- "dramaCheck": 1797796251345,
- "items": [
-  {
-   "id": "ne9230a9879",
-   "region": "il",
-   "cat": "sec",
-   "dramatic": true,
-   "top": 1,
-   "title": "מהומות באיילון: 43 שוטרים נפצעו בהפגנת הימין נגד הממשלה",
-   "summary": "מאות מפגינים פרצו לנתיבי איילון, יידו אבנים והציתו מדורות. 45 נעצרו והכביש נסגר לשש שעות.",
-   "detail": "מאות מפגינים מהימין פרצו את מחסומי המשטרה ועלו על נתיבי איילון בתל אביב, יידו אבנים, הציתו מדורות וירו זיקוקים, בהפגנה הגדולה ביותר נגד ממשלת איזנקוט מאז הקמתה.\nלפי המשטרה נפצעו 43 שוטרים, 13 מהם פונו לבית חולים, ו-45 מפגינים נעצרו. מד\"א פינה 34 פצועים. ניידת משטרה הוצתה ושני צעירים נעצרו בחשד למעורבות, וצלם ynet נפגע מאבן בראשו.\nהאיילון נסגר בין מחלף השריון למחלף רוקח לשש שעות, ותנועת הרכבות ליד תחנת השלום הופסקה כשמפגינים עלו על המסילה. המשטרה הפעילה מכת\"זית ורימוני הלם.\nלפי סוכנות AFP השתתפו בתחילת ההפגנה 7,000-8,000 איש. המפכ\"ל ציין כי עוצמת האלימות היא מהגבוהות זה שנים.",
-   "source": "The Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/article-918694",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751496",
-   "images": [
-    "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751496",
-    "https://images.jpost.com/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_537,w_822/751498"
-   ],
-   "published": "2026-12-20T09:42:00+02:00",
-   "batch": 1797796572571,
-   "tags": [
-    "הפגנות",
-    "איילון",
-    "משטרה",
-    "ממשלת איזנקוט"
-   ],
-   "others": [
+  "updated": 1797796572571,
+  "next": 1797832020000,
+  "dramaCheck": 1797805250591,
+  "items": [
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
-     "line": "הערכת המשתתפים של AFP ותגובות נתניהו וגולן"
+      "id": "ne9230a9879",
+      "region": "il",
+      "cat": "sec",
+      "dramatic": true,
+      "top": 1,
+      "title": "מהומות באיילון: 43 שוטרים נפצעו בהפגנת הימין נגד הממשלה",
+      "summary": "מאות מפגינים פרצו לנתיבי איילון, יידו אבנים והציתו מדורות. 45 נעצרו והכביש נסגר לשש שעות.",
+      "detail": "מאות מפגינים מהימין פרצו את מחסומי המשטרה ועלו על נתיבי איילון בתל אביב, יידו אבנים, הציתו מדורות וירו זיקוקים, בהפגנה הגדולה ביותר נגד ממשלת איזנקוט מאז הקמתה.\nלפי המשטרה נפצעו 43 שוטרים, 13 מהם פונו לבית חולים, ו-45 מפגינים נעצרו. מד\"א פינה 34 פצועים. ניידת משטרה הוצתה ושני צעירים נעצרו בחשד למעורבות, וצלם ynet נפגע מאבן בראשו.\nהאיילון נסגר בין מחלף השריון למחלף רוקח לשש שעות, ותנועת הרכבות ליד תחנת השלום הופסקה כשמפגינים עלו על המסילה. המשטרה הפעילה מכת\"זית ורימוני הלם.\nלפי סוכנות AFP השתתפו בתחילת ההפגנה 7,000-8,000 איש. המפכ\"ל ציין כי עוצמת האלימות היא מהגבוהות זה שנים.",
+      "source": "The Jerusalem Post",
+      "url": "https://www.jpost.com/israel-news/article-918694",
+      "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751496",
+      "images": [
+        "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751496",
+        "https://images.jpost.com/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_537,w_822/751498"
+      ],
+      "published": "2026-12-20T09:42:00+02:00",
+      "batch": 1797796572571,
+      "tags": [
+        "הפגנות",
+        "איילון",
+        "משטרה",
+        "ממשלת איזנקוט"
+      ],
+      "others": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+          "line": "הערכת המשתתפים של AFP ותגובות נתניהו וגולן"
+        },
+        {
+          "source": "PBS (AP)",
+          "url": "https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office",
+          "line": "דיווח סוכנות AP על ההפגנה הגדולה ביותר נגד הממשלה"
+        }
+      ]
     },
     {
-     "source": "PBS (AP)",
-     "url": "https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office",
-     "line": "דיווח סוכנות AP על ההפגנה הגדולה ביותר נגד הממשלה"
-    }
-   ]
-  },
-  {
-   "id": "n2e3c2184da",
-   "region": "il",
-   "cat": "sec",
-   "dramatic": false,
-   "top": 3,
-   "title": "נתניהו: \"נילחם בממשלה בכל מקום\"",
-   "summary": "בנאום בווידאו לעצרת בקפלן קרא נתניהו להיאבק בממשלת איזנקוט וכינה את השר יאיר גולן \"פשיסט\".",
-   "detail": "ראש האופוזיציה בנימין נתניהו נאם בשידור וידאו לעצרת בצומת קפלן ממקום סמוך, בשל הסדרי האבטחה, ואמר כי \"קיומנו בסכנה\".\nהוא התחייב להיאבק בממשלה \"בכנסת, ברחובות, בכל מקום\", הבהיר שהאופוזיציה לא תציל את הממשלה, ותקף את השר לביטחון הפנים יאיר גולן.\nגולן השיב כי נתניהו \"מלבה שנאה, אלימות וכאוס\". בליכוד מחו על הפסקת תנועת הרכבות בזמן ההפגנה.\nהדברים נאמרו על רקע ההפגנה האלימה באיילון ולחץ גובר ברחוב נגד הממשלה החדשה.",
-   "source": "The Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918709",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_720,w_1280/751497",
-   "images": [
-    "https://images.jpost.com/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_720,w_1280/751497",
-    "https://images.jpost.com/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_537,w_822/751495"
-   ],
-   "published": "2026-12-19T22:22:00+02:00",
-   "batch": 1797796572571,
-   "tags": [
-    "נתניהו",
-    "אופוזיציה",
-    "יאיר גולן"
-   ],
-   "others": [
-    {
-     "source": "JPost - עדכונים שוטפים",
-     "url": "https://www.jpost.com/israel-news/2026-12-20/live-updates-918722",
-     "line": "עדכונים שוטפים מהיום שאחרי העצרת"
-    }
-   ]
-  },
-  {
-   "id": "n5440728adc",
-   "region": "il",
-   "cat": "sec",
-   "dramatic": false,
-   "top": null,
-   "title": "יו\"ר הכנסת כהנא חולץ בידי יס\"מ אחרי מצור של ארבע שעות",
-   "summary": "מפגינים חסמו את ביתם של קרובי משפחתו של מתן כהנא בבני דקלים, ושוטרי יס\"מ חילצו אותו.",
-   "detail": "יו\"ר הכנסת מתן כהנא (ישר) שהה בשבת אצל קרובי משפחה בבני דקלים, ומפגינים התגודדו מחוץ לבית במשך כארבע שעות, חסמו את רכבו והכו עליו.\nלפי הדיווח, מתפללים יצאו מבית הכנסת כשנכנס, וכהנא לא הצליח להשלים מניין.\nבמוצאי שבת חילצו אותו שוטרי יס\"מ. ראש הממשלה איזנקוט גינה את האירוע, והשר גולן האשים את נתניהו בהסתה. ביישוב טענו שהמחאה הייתה לא אלימה.",
-   "source": "The Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918701",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751488",
-   "images": [
-    "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751488"
-   ],
-   "published": "2026-12-19T20:07:00+02:00",
-   "batch": 1797796572571,
-   "tags": [
-    "מתן כהנא",
-    "מחאה",
-    "כנסת"
-   ],
-   "others": []
-  },
-  {
-   "id": "n664ce6e629",
-   "region": "il",
-   "cat": "jew",
-   "dramatic": false,
-   "top": 2,
-   "title": "הממשלה אישרה פה אחד את מתווה חוק השירות",
-   "summary": "ההחלטה אינה מעניקה עדיין פטורים ואינה קובעת יעדי גיוס. ועדה בראשות האלוף (מיל') אליעזר שקדי תגבש המלצות.",
-   "detail": "הממשלה אישרה ביום ראשון פה אחד את הצעת ראש הממשלה איזנקוט ושר הביטחון ליברמן לקדם חקיקה בנושא השירות הצבאי, במסגרת ההסכם הקואליציוני עם יהדות התורה.\nההחלטה אינה מעניקה פטורים ואינה קובעת עדיין מספרי גיוס. ועדה ציבורית-ממשלתית בראשות האלוף (מיל') אליעזר שקדי תמליץ על יעדי כוח אדם, וליברמן ימנה אותה תוך שבעה ימים. היועמ\"שית, המפכ\"ל והפצ\"ר יציגו תוך 21 יום סדרי עדיפויות לאכיפה.\nברגע האחרון הוסר סעיף שהיה מאפשר לעריקים לחתום על הצהרה ולדחות את האכיפה. איזנקוט אמר שלצה\"ל חסרים 12-15 אלף חיילים, וליברמן הודיע על כוונה להאריך את השירות הסדיר ל-36 חודשים.\nבאגף התקציבים באוצר הזהירו מפגיעה בתמריץ להתגייס. ההמלצות צפויות כחודשיים לאחר מינוי הוועדה.",
-   "source": "The Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/defense-news/article-918782",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/634183",
-   "images": [
-    "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/634183",
-    "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_537,w_822/751555"
-   ],
-   "published": "2026-12-20T16:29:00+02:00",
-   "batch": 1797796572571,
-   "tags": [
-    "חוק הגיוס",
-    "בני ישיבות",
-    "ועדת שקדי"
-   ],
-   "others": [
-    {
-     "source": "The Jerusalem Post",
-     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918743",
-     "line": "הסעיף שהוסר וההסתייגויות של האוצר"
+      "id": "n2e3c2184da",
+      "region": "il",
+      "cat": "sec",
+      "dramatic": false,
+      "top": 3,
+      "title": "נתניהו: \"נילחם בממשלה בכל מקום\"",
+      "summary": "בנאום בווידאו לעצרת בקפלן קרא נתניהו להיאבק בממשלת איזנקוט וכינה את השר יאיר גולן \"פשיסט\".",
+      "detail": "ראש האופוזיציה בנימין נתניהו נאם בשידור וידאו לעצרת בצומת קפלן ממקום סמוך, בשל הסדרי האבטחה, ואמר כי \"קיומנו בסכנה\".\nהוא התחייב להיאבק בממשלה \"בכנסת, ברחובות, בכל מקום\", הבהיר שהאופוזיציה לא תציל את הממשלה, ותקף את השר לביטחון הפנים יאיר גולן.\nגולן השיב כי נתניהו \"מלבה שנאה, אלימות וכאוס\". בליכוד מחו על הפסקת תנועת הרכבות בזמן ההפגנה.\nהדברים נאמרו על רקע ההפגנה האלימה באיילון ולחץ גובר ברחוב נגד הממשלה החדשה.",
+      "source": "The Jerusalem Post",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918709",
+      "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_720,w_1280/751497",
+      "images": [
+        "https://images.jpost.com/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_720,w_1280/751497",
+        "https://images.jpost.com/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_537,w_822/751495"
+      ],
+      "published": "2026-12-19T22:22:00+02:00",
+      "batch": 1797796572571,
+      "tags": [
+        "נתניהו",
+        "אופוזיציה",
+        "יאיר גולן"
+      ],
+      "others": [
+        {
+          "source": "JPost - עדכונים שוטפים",
+          "url": "https://www.jpost.com/israel-news/2026-12-20/live-updates-918722",
+          "line": "עדכונים שוטפים מהיום שאחרי העצרת"
+        }
+      ]
     },
     {
-     "source": "כיפה",
-     "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1238380-0/",
-     "line": "עקרונות המתווה: הבחנה אישית במקום מכסות"
-    }
-   ]
-  },
-  {
-   "id": "n01c42e9db7",
-   "region": "il",
-   "cat": "sec",
-   "dramatic": false,
-   "top": null,
-   "title": "ישראל גנץ פורש מראשות מועצת יש\"ע",
-   "summary": "ראש מועצת בנימין לא יתמודד לקדנציה נוספת, ושי אלון מבית אל צפוי להחליפו.",
-   "detail": "ראש המועצה האזורית בנימין, ישראל גנץ, יפרוש מתפקיד יו\"ר מועצת יש\"ע אחרי כשנתיים וחצי.\nגנץ נבחר במאי 2024 על ידי ראשי הרשויות ביהודה ושומרון, במקום שלמה נאמן.\nלפי הדיווח, ראש מועצת בית אל שי אלון יחליף אותו, וגנץ ימשיך לכהן כראש מועצת בנימין. השינוי מגיע בתחילת דרכה של הממשלה החדשה.",
-   "source": "The Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918736",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_720,w_1280/738823",
-   "images": [
-    "https://images.jpost.com/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_720,w_1280/738823"
-   ],
-   "published": "2026-12-20T09:02:00+02:00",
-   "batch": 1797796572571,
-   "tags": [
-    "מועצת יש\"ע",
-    "ישראל גנץ",
-    "התיישבות"
-   ],
-   "others": []
-  },
-  {
-   "id": "n7311cf72c5",
-   "region": "il",
-   "cat": "sec",
-   "dramatic": false,
-   "top": 4,
-   "title": "השב\"כ מגייס דוברי טורקית: חמאס מכוון פיגועים מטורקיה",
-   "summary": "גורמי ביטחון מזהים עלייה בניסיונות של מפקדת חמאס בטורקיה לכוון פיגועים ביהודה ושומרון.",
-   "detail": "השב\"כ פרסם מודעות דרושים לדוברי טורקית ברמת שפת אם לתפקידי מודיעין אותות וסייבר.\nלפי דיווח בגלי צה\"ל, גורמי ביטחון בכירים מזהים עלייה משמעותית בניסיונות של מפקדת חמאס בטורקיה לכוון פיגועים ביהודה ושומרון.\nבתוך 24 שעות חקרו השב\"כ וצה\"ל יותר מ-50 חשודים בחברות בחמאס. לפי השב\"כ, מתחילת 2026 סוכלו יותר מ-1,000 פיגועים משמעותיים. טורקיה אינה מגדירה את חמאס כארגון טרור.",
-   "source": "The Jerusalem Post",
-   "url": "https://www.jpost.com/israel-news/article-918739",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_720,w_1280/425105",
-   "images": [
-    "https://images.jpost.com/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_720,w_1280/425105",
-    "https://images.jpost.com/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_537,w_822/612808"
-   ],
-   "published": "2026-12-20T09:37:00+02:00",
-   "batch": 1797796572571,
-   "tags": [
-    "שב\"כ",
-    "חמאס",
-    "טורקיה"
-   ],
-   "others": []
-  },
-  {
-   "id": "n88679fe3a6",
-   "region": "il",
-   "cat": "jew",
-   "dramatic": false,
-   "top": null,
-   "title": "צום עשרה בטבת: יום הקדיש הכללי",
-   "summary": "הצום חל היום מעלות השחר ועד צאת הכוכבים. הרבנות קבעה אותו כיום קדיש כללי לנספי השואה.",
-   "detail": "צום עשרה בטבת חל השנה ביום ראשון, 20 בדצמבר. הצום החל בירושלים ב-05:22 ובתל אביב ב-05:24, ומסתיים בירושלים ב-17:03 ובתל אביב ב-16:59.\nלוחמים פטורים מהצום, וחיילים בעורף מתבקשים לצום ולהתייעץ עם רב היחידה.\nבשנת תשי\"א קבעה הרבנות הראשית את היום כיום הקדיש הכללי לנספי השואה שיום מותם אינו ידוע.",
-   "source": "ynet",
-   "url": "https://www.ynet.co.il/judaism/article/95faih0k1",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/16/By3G8ydtGx/By3G8ydtGx_993_741_1811_1020_0_large.jpg",
-   "images": [
-    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/16/By3G8ydtGx/By3G8ydtGx_993_741_1811_1020_0_large.jpg",
-    "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2023/10/19/Byx1lB1Jza/Byx1lB1Jza_0_0_3000_2000_0_x-large.jpg"
-   ],
-   "published": "2026-12-19T18:02:00+02:00",
-   "batch": 1797796572571,
-   "tags": [
-    "עשרה בטבת",
-    "צום",
-    "קדיש"
-   ],
-   "others": []
-  },
-  {
-   "id": "na8e737cef4",
-   "region": "il",
-   "cat": "flash",
-   "dramatic": false,
-   "top": null,
-   "title": "חיפה מציינת את \"חג החגים\" על רקע מתיחות בין יהודים לערבים",
-   "summary": "משפחות השתתפו בפסטיבל הרב-דתי בחיפה, בזמן שהמתיחות הפוליטית מתגברת בעקבות המחאות נגד הממשלה.",
-   "detail": "בחיפה, עיר מעורבת של כ-300 אלף תושבים, התקיים פסטיבל \"חג החגים\" המשלב את חגי הדתות השונות.\nהאירוע התקיים יום אחרי האלימות בהפגנה בתל אביב, ועל רקע קריאות נתניהו לתומכיו לצאת נגד הממשלה שלטענתו נשענת על \"תומכי טרור\".\nהערבים מהווים כחמישית מאוכלוסיית ישראל, ומפלגות ערביות זכו בייצוג שיא בבחירות באוקטובר. מנהיגי דתות קראו לגנות אלימות נגד כל הקהילות.",
-   "source": "AP (Click2Houston)",
-   "url": "https://www.click2houston.com/news/world/2026/12/20/israeli-city-celebrates-interfaith-holiday-even-as-arab-jewish-tensions-escalate/",
-   "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/2V2WXMD64FEGXOCYSHD42CX2OA.jpg?api_key=click2houston_85fdeb57f8cd3635",
-   "images": [
-    "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/2V2WXMD64FEGXOCYSHD42CX2OA.jpg?api_key=click2houston_85fdeb57f8cd3635",
-    "https://bc.gmg.io/image/upload/q_auto,c_lfill,w_2560,h_1707,f_webp/media/gmg/JACAHQY3BNADJGY4SX3FU67M3Q.jpg?api_key=click2houston_85fdeb57f8cd3635"
-   ],
-   "published": "2026-12-20T18:32:45Z",
-   "batch": 1797796572571,
-   "tags": [
-    "חיפה",
-    "דו-קיום",
-    "מתיחות"
-   ],
-   "others": []
-  },
-  {
-   "id": "n775352c0b2",
-   "region": "world",
-   "cat": "jew",
-   "dramatic": false,
-   "top": 5,
-   "title": "ולנסיה: כתב אישום נגד זוג שהטריד שכנים יהודים",
-   "summary": "התביעה בספרד מבקשת יותר מחמש שנות מאסר לכל אחד מבני הזוג על הטרדה אנטישמית ממושכת.",
-   "detail": "בני זוג בוולנסיה שבספרד עומדים לדין בחשד להטרדה אנטישמית ממושכת של שכניהם היהודים.\nהתביעה מבקשת חמש שנים ושלושה חודשי מאסר לכל אחד מהם, בגין עבירת שנאה ושתי עבירות איומים. לפי כתב האישום, בין 2020 ל-2023 השליכו פחיות, אשפה וסיגריות בוערות מהחלון, צעקו קריאות נגד יהודים, ובאפריל 2023 צלצלו בפעמון 15 דקות ברציפות.\nהנאשמים מכחישים, וסנגורם טוען שמדובר בסכסוך שכנים ושלא הוצגו ראיות ישירות.",
-   "source": "ynet",
-   "url": "https://www.ynet.co.il/judaism/article/h1gbh9rbxl",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/20/SkSc3qrbXe/SkSc3qrbXe_0_83_1000_563_0_large.jpg",
-   "images": [
-    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/20/SkSc3qrbXe/SkSc3qrbXe_0_83_1000_563_0_large.jpg",
-    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/20/SkSc3qrbXe/SkSc3qrbXe_0_0_1000_674_0_x-large.jpg"
-   ],
-   "published": "2026-12-20T19:24:38Z",
-   "batch": 1797796572571,
-   "tags": [
-    "ספרד",
-    "אנטישמיות",
-    "משפט"
-   ],
-   "others": []
-  },
-  {
-   "id": "nf7ae2cf4ad",
-   "region": "world",
-   "cat": "jew",
-   "dramatic": false,
-   "top": null,
-   "title": "מחזור עם איור חנוכייה נמכר ביותר מ-4 מיליון דולר",
-   "summary": "במכירת היודאיקה של סותבי'ס בניו יורק נמכרו שני מחזורי תפילה מתקופת הרנסנס ב-4.268 מיליון דולר כל אחד.",
-   "detail": "במכירת היודאיקה של בית המכירות סותבי'ס בניו יורק נמכר מחזור מאויר משנת 1475 בערך, מעשה ידי יואל בן שמעון, הכולל איור של חנוכייה, ב-4.268 מיליון דולר.\nמחזור נוסף, שעוטר בידי אמנים נוצרים, נמכר בדיוק באותו סכום. ספר תורה זעיר מגליציה, בגובה של פחות משישה סנטימטרים, נמכר ב-486,400 דולר.\nקנקן כסף מפרנקפורט מהמאה ה-18 הקשור למשפחת רוטשילד נמכר ב-294,400 דולר בלבד, מתחת להערכה, וכריכת זהב לא נמכרה. שישה מהפריטים המובילים הניבו יחד יותר מ-14.4 מיליון דולר.",
-   "source": "ynet",
-   "url": "https://www.ynet.co.il/judaism/article/sjhd1tbwmg",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/14/SkMLm2xBFze/SkMLm2xBFze_0_89_653_368_0_large.jpg",
-   "images": [
-    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/14/SkMLm2xBFze/SkMLm2xBFze_0_89_653_368_0_large.jpg",
-    "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/14/SJIX2gBFMe/SJIX2gBFMe_0_0_800_616_0_x-large.jpg"
-   ],
-   "published": "2026-12-20T16:30:52Z",
-   "batch": 1797796572571,
-   "tags": [
-    "יודאיקה",
-    "סותבי'ס",
-    "כתבי יד"
-   ],
-   "others": []
-  },
-  {
-   "id": "n7e0a41ffbc",
-   "region": "world",
-   "cat": "flash",
-   "dramatic": true,
-   "top": null,
-   "title": "אסון המכרה בהודו: מספר ההרוגים עלה ל-50",
-   "summary": "פיצוץ במכרה הפחם צ'ינקורי ליד אסנסול שבמערב בנגל. לפי רויטרס עלה מספר ההרוגים ל-50 ושמונה עדיין נעדרים.",
-   "detail": "פיצוץ אירע ב-13 בדצמבר במכרה הפחם צ'ינקורי באזור קולטי ליד אסנסול שבמערב בנגל, במהלך המשמרת השנייה.\nהמכרה שייך לחברת ECL, חברת בת של Coal India, אך מופעל בידי חברה פרטית. בחלקים מהמכרה נמדדו ריכוזים גבוהים מאוד של פחמן חד-חמצני ומתאן, מה שהקשה על החילוץ.\nלפי עדכון של רויטרס, מספר ההרוגים עלה ל-50 ושמונה כורים עדיין נעדרים. המשטרה פתחה בחקירה נגד בכירים בחברה המפעילה ושניים נעצרו, על רקע טענות לרשלנות.",
-   "source": "NewsGram",
-   "url": "https://www.newsgram.com/west-bengal/2026/12/17/asansol-chinakuri-mine-accident",
-   "image": "https://media.assettype.com/newsgram%2F2026-12-17%2Fks1354kt%2Fchinakuri-mine.webp?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "images": [
-    "https://media.assettype.com/newsgram%2F2026-12-17%2Fks1354kt%2Fchinakuri-mine.webp?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
-   ],
-   "published": "2026-12-17T10:30:00+05:30",
-   "batch": 1797796572571,
-   "tags": [
-    "הודו",
-    "מכרה פחם",
-    "אסון"
-   ],
-   "others": [
+      "id": "n5440728adc",
+      "region": "il",
+      "cat": "sec",
+      "dramatic": false,
+      "top": null,
+      "title": "יו\"ר הכנסת כהנא חולץ בידי יס\"מ אחרי מצור של ארבע שעות",
+      "summary": "מפגינים חסמו את ביתם של קרובי משפחתו של מתן כהנא בבני דקלים, ושוטרי יס\"מ חילצו אותו.",
+      "detail": "יו\"ר הכנסת מתן כהנא (ישר) שהה בשבת אצל קרובי משפחה בבני דקלים, ומפגינים התגודדו מחוץ לבית במשך כארבע שעות, חסמו את רכבו והכו עליו.\nלפי הדיווח, מתפללים יצאו מבית הכנסת כשנכנס, וכהנא לא הצליח להשלים מניין.\nבמוצאי שבת חילצו אותו שוטרי יס\"מ. ראש הממשלה איזנקוט גינה את האירוע, והשר גולן האשים את נתניהו בהסתה. ביישוב טענו שהמחאה הייתה לא אלימה.",
+      "source": "The Jerusalem Post",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918701",
+      "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751488",
+      "images": [
+        "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751488"
+      ],
+      "published": "2026-12-19T20:07:00+02:00",
+      "batch": 1797796572571,
+      "tags": [
+        "מתן כהנא",
+        "מחאה",
+        "כנסת"
+      ],
+      "others": []
+    },
     {
-     "source": "Reuters (Devdiscourse)",
-     "url": "https://www.devdiscourse.com/article/international/4023620-reuters-world-news-summary",
-     "line": "העדכון האחרון: 50 הרוגים ושמונה נעדרים"
+      "id": "n664ce6e629",
+      "region": "il",
+      "cat": "jew",
+      "dramatic": false,
+      "top": 2,
+      "title": "הממשלה אישרה פה אחד את מתווה חוק השירות",
+      "summary": "ההחלטה אינה מעניקה עדיין פטורים ואינה קובעת יעדי גיוס. ועדה בראשות האלוף (מיל') אליעזר שקדי תגבש המלצות.",
+      "detail": "הממשלה אישרה ביום ראשון פה אחד את הצעת ראש הממשלה איזנקוט ושר הביטחון ליברמן לקדם חקיקה בנושא השירות הצבאי, במסגרת ההסכם הקואליציוני עם יהדות התורה.\nההחלטה אינה מעניקה פטורים ואינה קובעת עדיין מספרי גיוס. ועדה ציבורית-ממשלתית בראשות האלוף (מיל') אליעזר שקדי תמליץ על יעדי כוח אדם, וליברמן ימנה אותה תוך שבעה ימים. היועמ\"שית, המפכ\"ל והפצ\"ר יציגו תוך 21 יום סדרי עדיפויות לאכיפה.\nברגע האחרון הוסר סעיף שהיה מאפשר לעריקים לחתום על הצהרה ולדחות את האכיפה. איזנקוט אמר שלצה\"ל חסרים 12-15 אלף חיילים, וליברמן הודיע על כוונה להאריך את השירות הסדיר ל-36 חודשים.\nבאגף התקציבים באוצר הזהירו מפגיעה בתמריץ להתגייס. ההמלצות צפויות כחודשיים לאחר מינוי הוועדה.",
+      "source": "The Jerusalem Post",
+      "url": "https://www.jpost.com/israel-news/defense-news/article-918782",
+      "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/634183",
+      "images": [
+        "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/634183",
+        "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_537,w_822/751555"
+      ],
+      "published": "2026-12-20T16:29:00+02:00",
+      "batch": 1797796572571,
+      "tags": [
+        "חוק הגיוס",
+        "בני ישיבות",
+        "ועדת שקדי"
+      ],
+      "others": [
+        {
+          "source": "The Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918743",
+          "line": "הסעיף שהוסר וההסתייגויות של האוצר"
+        },
+        {
+          "source": "כיפה",
+          "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1238380-0/",
+          "line": "עקרונות המתווה: הבחנה אישית במקום מכסות"
+        }
+      ]
+    },
+    {
+      "id": "n01c42e9db7",
+      "region": "il",
+      "cat": "sec",
+      "dramatic": false,
+      "top": null,
+      "title": "ישראל גנץ פורש מראשות מועצת יש\"ע",
+      "summary": "ראש מועצת בנימין לא יתמודד לקדנציה נוספת, ושי אלון מבית אל צפוי להחליפו.",
+      "detail": "ראש המועצה האזורית בנימין, ישראל גנץ, יפרוש מתפקיד יו\"ר מועצת יש\"ע אחרי כשנתיים וחצי.\nגנץ נבחר במאי 2024 על ידי ראשי הרשויות ביהודה ושומרון, במקום שלמה נאמן.\nלפי הדיווח, ראש מועצת בית אל שי אלון יחליף אותו, וגנץ ימשיך לכהן כראש מועצת בנימין. השינוי מגיע בתחילת דרכה של הממשלה החדשה.",
+      "source": "The Jerusalem Post",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918736",
+      "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_720,w_1280/738823",
+      "images": [
+        "https://images.jpost.com/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_720,w_1280/738823"
+      ],
+      "published": "2026-12-20T09:02:00+02:00",
+      "batch": 1797796572571,
+      "tags": [
+        "מועצת יש\"ע",
+        "ישראל גנץ",
+        "התיישבות"
+      ],
+      "others": []
+    },
+    {
+      "id": "n7311cf72c5",
+      "region": "il",
+      "cat": "sec",
+      "dramatic": false,
+      "top": 4,
+      "title": "השב\"כ מגייס דוברי טורקית: חמאס מכוון פיגועים מטורקיה",
+      "summary": "גורמי ביטחון מזהים עלייה בניסיונות של מפקדת חמאס בטורקיה לכוון פיגועים ביהודה ושומרון.",
+      "detail": "השב\"כ פרסם מודעות דרושים לדוברי טורקית ברמת שפת אם לתפקידי מודיעין אותות וסייבר.\nלפי דיווח בגלי צה\"ל, גורמי ביטחון בכירים מזהים עלייה משמעותית בניסיונות של מפקדת חמאס בטורקיה לכוון פיגועים ביהודה ושומרון.\nבתוך 24 שעות חקרו השב\"כ וצה\"ל יותר מ-50 חשודים בחברות בחמאס. לפי השב\"כ, מתחילת 2026 סוכלו יותר מ-1,000 פיגועים משמעותיים. טורקיה אינה מגדירה את חמאס כארגון טרור.",
+      "source": "The Jerusalem Post",
+      "url": "https://www.jpost.com/israel-news/article-918739",
+      "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_720,w_1280/425105",
+      "images": [
+        "https://images.jpost.com/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_720,w_1280/425105",
+        "https://images.jpost.com/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_537,w_822/612808"
+      ],
+      "published": "2026-12-20T09:37:00+02:00",
+      "batch": 1797796572571,
+      "tags": [
+        "שב\"כ",
+        "חמאס",
+        "טורקיה"
+      ],
+      "others": []
+    },
+    {
+      "id": "n88679fe3a6",
+      "region": "il",
+      "cat": "jew",
+      "dramatic": false,
+      "top": null,
+      "title": "צום עשרה בטבת: יום הקדיש הכללי",
+      "summary": "הצום חל היום מעלות השחר ועד צאת הכוכבים. הרבנות קבעה אותו כיום קדיש כללי לנספי השואה.",
+      "detail": "צום עשרה בטבת חל השנה ביום ראשון, 20 בדצמבר. הצום החל בירושלים ב-05:22 ובתל אביב ב-05:24, ומסתיים בירושלים ב-17:03 ובתל אביב ב-16:59.\nלוחמים פטורים מהצום, וחיילים בעורף מתבקשים לצום ולהתייעץ עם רב היחידה.\nבשנת תשי\"א קבעה הרבנות הראשית את היום כיום הקדיש הכללי לנספי השואה שיום מותם אינו ידוע.",
+      "source": "ynet",
+      "url": "https://www.ynet.co.il/judaism/article/95faih0k1",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/16/By3G8ydtGx/By3G8ydtGx_993_741_1811_1020_0_large.jpg",
+      "images": [
+        "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/16/By3G8ydtGx/By3G8ydtGx_993_741_1811_1020_0_large.jpg",
+        "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2023/10/19/Byx1lB1Jza/Byx1lB1Jza_0_0_3000_2000_0_x-large.jpg"
+      ],
+      "published": "2026-12-19T18:02:00+02:00",
+      "batch": 1797796572571,
+      "tags": [
+        "עשרה בטבת",
+        "צום",
+        "קדיש"
+      ],
+      "others": []
+    },
+    {
+      "id": "na8e737cef4",
+      "region": "il",
+      "cat": "flash",
+      "dramatic": false,
+      "top": null,
+      "title": "חיפה מציינת את \"חג החגים\" על רקע מתיחות בין יהודים לערבים",
+      "summary": "משפחות השתתפו בפסטיבל הרב-דתי בחיפה, בזמן שהמתיחות הפוליטית מתגברת בעקבות המחאות נגד הממשלה.",
+      "detail": "בחיפה, עיר מעורבת של כ-300 אלף תושבים, התקיים פסטיבל \"חג החגים\" המשלב את חגי הדתות השונות.\nהאירוע התקיים יום אחרי האלימות בהפגנה בתל אביב, ועל רקע קריאות נתניהו לתומכיו לצאת נגד הממשלה שלטענתו נשענת על \"תומכי טרור\".\nהערבים מהווים כחמישית מאוכלוסיית ישראל, ומפלגות ערביות זכו בייצוג שיא בבחירות באוקטובר. מנהיגי דתות קראו לגנות אלימות נגד כל הקהילות.",
+      "source": "AP (Click2Houston)",
+      "url": "https://www.click2houston.com/news/world/2026/12/20/israeli-city-celebrates-interfaith-holiday-even-as-arab-jewish-tensions-escalate/",
+      "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/2V2WXMD64FEGXOCYSHD42CX2OA.jpg?api_key=click2houston_85fdeb57f8cd3635",
+      "images": [
+        "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/2V2WXMD64FEGXOCYSHD42CX2OA.jpg?api_key=click2houston_85fdeb57f8cd3635",
+        "https://bc.gmg.io/image/upload/q_auto,c_lfill,w_2560,h_1707,f_webp/media/gmg/JACAHQY3BNADJGY4SX3FU67M3Q.jpg?api_key=click2houston_85fdeb57f8cd3635"
+      ],
+      "published": "2026-12-20T18:32:45Z",
+      "batch": 1797796572571,
+      "tags": [
+        "חיפה",
+        "דו-קיום",
+        "מתיחות"
+      ],
+      "others": []
+    },
+    {
+      "id": "n775352c0b2",
+      "region": "world",
+      "cat": "jew",
+      "dramatic": false,
+      "top": 5,
+      "title": "ולנסיה: כתב אישום נגד זוג שהטריד שכנים יהודים",
+      "summary": "התביעה בספרד מבקשת יותר מחמש שנות מאסר לכל אחד מבני הזוג על הטרדה אנטישמית ממושכת.",
+      "detail": "בני זוג בוולנסיה שבספרד עומדים לדין בחשד להטרדה אנטישמית ממושכת של שכניהם היהודים.\nהתביעה מבקשת חמש שנים ושלושה חודשי מאסר לכל אחד מהם, בגין עבירת שנאה ושתי עבירות איומים. לפי כתב האישום, בין 2020 ל-2023 השליכו פחיות, אשפה וסיגריות בוערות מהחלון, צעקו קריאות נגד יהודים, ובאפריל 2023 צלצלו בפעמון 15 דקות ברציפות.\nהנאשמים מכחישים, וסנגורם טוען שמדובר בסכסוך שכנים ושלא הוצגו ראיות ישירות.",
+      "source": "ynet",
+      "url": "https://www.ynet.co.il/judaism/article/h1gbh9rbxl",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/20/SkSc3qrbXe/SkSc3qrbXe_0_83_1000_563_0_large.jpg",
+      "images": [
+        "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/20/SkSc3qrbXe/SkSc3qrbXe_0_83_1000_563_0_large.jpg",
+        "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/20/SkSc3qrbXe/SkSc3qrbXe_0_0_1000_674_0_x-large.jpg"
+      ],
+      "published": "2026-12-20T19:24:38Z",
+      "batch": 1797796572571,
+      "tags": [
+        "ספרד",
+        "אנטישמיות",
+        "משפט"
+      ],
+      "others": []
+    },
+    {
+      "id": "nf7ae2cf4ad",
+      "region": "world",
+      "cat": "jew",
+      "dramatic": false,
+      "top": null,
+      "title": "מחזור עם איור חנוכייה נמכר ביותר מ-4 מיליון דולר",
+      "summary": "במכירת היודאיקה של סותבי'ס בניו יורק נמכרו שני מחזורי תפילה מתקופת הרנסנס ב-4.268 מיליון דולר כל אחד.",
+      "detail": "במכירת היודאיקה של בית המכירות סותבי'ס בניו יורק נמכר מחזור מאויר משנת 1475 בערך, מעשה ידי יואל בן שמעון, הכולל איור של חנוכייה, ב-4.268 מיליון דולר.\nמחזור נוסף, שעוטר בידי אמנים נוצרים, נמכר בדיוק באותו סכום. ספר תורה זעיר מגליציה, בגובה של פחות משישה סנטימטרים, נמכר ב-486,400 דולר.\nקנקן כסף מפרנקפורט מהמאה ה-18 הקשור למשפחת רוטשילד נמכר ב-294,400 דולר בלבד, מתחת להערכה, וכריכת זהב לא נמכרה. שישה מהפריטים המובילים הניבו יחד יותר מ-14.4 מיליון דולר.",
+      "source": "ynet",
+      "url": "https://www.ynet.co.il/judaism/article/sjhd1tbwmg",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/14/SkMLm2xBFze/SkMLm2xBFze_0_89_653_368_0_large.jpg",
+      "images": [
+        "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/14/SkMLm2xBFze/SkMLm2xBFze_0_89_653_368_0_large.jpg",
+        "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/14/SJIX2gBFMe/SJIX2gBFMe_0_0_800_616_0_x-large.jpg"
+      ],
+      "published": "2026-12-20T16:30:52Z",
+      "batch": 1797796572571,
+      "tags": [
+        "יודאיקה",
+        "סותבי'ס",
+        "כתבי יד"
+      ],
+      "others": []
+    },
+    {
+      "id": "n7e0a41ffbc",
+      "region": "world",
+      "cat": "flash",
+      "dramatic": true,
+      "top": null,
+      "title": "אסון המכרה בהודו: מספר ההרוגים עלה ל-50",
+      "summary": "פיצוץ במכרה הפחם צ'ינקורי ליד אסנסול שבמערב בנגל. לפי רויטרס עלה מספר ההרוגים ל-50 ושמונה עדיין נעדרים.",
+      "detail": "פיצוץ אירע ב-13 בדצמבר במכרה הפחם צ'ינקורי באזור קולטי ליד אסנסול שבמערב בנגל, במהלך המשמרת השנייה.\nהמכרה שייך לחברת ECL, חברת בת של Coal India, אך מופעל בידי חברה פרטית. בחלקים מהמכרה נמדדו ריכוזים גבוהים מאוד של פחמן חד-חמצני ומתאן, מה שהקשה על החילוץ.\nלפי עדכון של רויטרס, מספר ההרוגים עלה ל-50 ושמונה כורים עדיין נעדרים. המשטרה פתחה בחקירה נגד בכירים בחברה המפעילה ושניים נעצרו, על רקע טענות לרשלנות.",
+      "source": "NewsGram",
+      "url": "https://www.newsgram.com/west-bengal/2026/12/17/asansol-chinakuri-mine-accident",
+      "image": "https://media.assettype.com/newsgram%2F2026-12-17%2Fks1354kt%2Fchinakuri-mine.webp?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "images": [
+        "https://media.assettype.com/newsgram%2F2026-12-17%2Fks1354kt%2Fchinakuri-mine.webp?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+      ],
+      "published": "2026-12-17T10:30:00+05:30",
+      "batch": 1797796572571,
+      "tags": [
+        "הודו",
+        "מכרה פחם",
+        "אסון"
+      ],
+      "others": [
+        {
+          "source": "Reuters (Devdiscourse)",
+          "url": "https://www.devdiscourse.com/article/international/4023620-reuters-world-news-summary",
+          "line": "העדכון האחרון: 50 הרוגים ושמונה נעדרים"
+        }
+      ]
+    },
+    {
+      "id": "ne0521e45f9",
+      "region": "world",
+      "cat": "sec",
+      "dramatic": false,
+      "top": null,
+      "title": "החות'ים פגעו בתחנת כוח בג'יזאן שבסעודיה",
+      "summary": "טיל פגע בתחנת כוח בדרום סעודיה וגרם להפסקות חשמל. הקואליציה הסעודית מאיימת בתגובה.",
+      "detail": "טיל ששוגר מתימן פגע בתחנת ייצור חשמל באזור ג'יזאן שבדרום סעודיה וגרם להפסקת חשמל לחלק מהצרכנים. לא היו נפגעים, ורוב הצרכנים חוברו מחדש.\nדובר הקואליציה בהנהגת סעודיה, טורקי אל-מאלכי, אמר שהתקיפות \"ייענו בתגובה\". מערכות ההגנה יירטו שני טילים בליסטיים ששוגרו לעבר מזרח המדינה.\nלפי רויטרס, החות'ים טענו מאוחר יותר שפגעו בשלוש תחנות כוח בג'יזאן, וכלי תקשורת שלהם דיווחו על תקיפות אוויריות בצנעא ובחודיידה.",
+      "source": "The National",
+      "url": "https://www.thenationalnews.com/news/gulf/2026/12/17/houthi-attack-disrupts-power-supplies-in-saudi-arabias-jazan-region/",
+      "image": "https://www.thenationalnews.com/resizer/v2/RUX27XNJCVDY5AT4OE7TUZCCIE.jpg?auth=f97285bafeac554b99ffbb4228f84c7ff5f0dea8cebeb616c7179d278c0ac61a&smart=true&width=1200&height=630",
+      "images": [
+        "https://www.thenationalnews.com/resizer/v2/RUX27XNJCVDY5AT4OE7TUZCCIE.jpg?auth=f97285bafeac554b99ffbb4228f84c7ff5f0dea8cebeb616c7179d278c0ac61a&smart=true&width=1200&height=630"
+      ],
+      "published": "2026-12-17T04:47:44Z",
+      "batch": 1797796572571,
+      "tags": [
+        "חות'ים",
+        "סעודיה",
+        "תימן"
+      ],
+      "others": []
+    },
+    {
+      "id": "n0be2d80c30",
+      "region": "world",
+      "cat": "tech",
+      "dramatic": false,
+      "top": null,
+      "title": "שתי מולקולות טבעיות כחלופה לאוזמפיק",
+      "summary": "חוקרי סטנפורד גילו בעזרת AI שני פפטידים שמדכאים תיאבון בבעלי חיים, בלי לפעול דרך מנגנון GLP-1.",
+      "detail": "צוותים בהובלת אוניברסיטת סטנפורד דיווחו על שני פפטידים טבעיים, BRP ו-BRP3, שמדכאים תיאבון בבעלי חיים בלי לפעול דרך מנגנון ה-GLP-1 של תרופות כמו אוזמפיק.\nאלגוריתם בינה מלאכותית סרק 20 אלף גנים אנושיים וצמצם אותם ל-373 מועמדים. בעכברים ובחזירים ננסיים הפחית BRP את צריכת המזון בעד 50% בשעה שלאחר המתן.\nעכברים שמנים שקיבלו את החומר במשך 14 יום ירדו במשקל, בעיקר בשומן, בזמן שקבוצת הביקורת עלתה.\nהממצאים הם בבעלי חיים בלבד, והחוקרים מדגישים שהבטיחות והיעילות בבני אדם עדיין לא ידועות.",
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm",
+      "image": "",
+      "images": [],
+      "published": "2026-12-20T12:00:00Z",
+      "batch": 1797796572571,
+      "tags": [
+        "רפואה",
+        "השמנה",
+        "בינה מלאכותית"
+      ],
+      "others": []
+    },
+    {
+      "id": "nada98ff0ad",
+      "region": "world",
+      "cat": "tech",
+      "dramatic": false,
+      "top": null,
+      "title": "מפת המסה הרגישה ביותר של היקום, מהקוטב הדרומי",
+      "summary": "טלסקופ הקוטב הדרומי מיפה את התפלגות החומר ביקום בעזרת עדשות כבידה של קרינת הרקע הקוסמית.",
+      "detail": "צוות בינלאומי של 30 מוסדות פרסם את מפת המסה הרגישה ביותר עד כה, המבוססת על עדשות כבידה של קרינת הרקע הקוסמית, ה\"זוהר\" שנותר מהמפץ הגדול.\nהמפה מכסה כ-1,500 מעלות רבועות ומבוססת על נתוני 2019-2020 של טלסקופ הקוטב הדרומי. התוצאות תואמות את מדידות לוויין פלאנק וטלסקופ אטקמה.\nהמטרה הבאה היא למדוד את מסת הנייטרינו ולחפש גלי כבידה קדומים, ונתונים של שש שנים נוספות נמצאים בניתוח.",
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
+      "image": "https://www.sciencedaily.com/images/1920/south-pole-telescope-blue.webp",
+      "images": [
+        "https://www.sciencedaily.com/images/1920/south-pole-telescope-blue.webp"
+      ],
+      "published": "2026-12-19T12:00:00Z",
+      "batch": 1797796572571,
+      "tags": [
+        "אסטרונומיה",
+        "קוסמולוגיה",
+        "חומר אפל"
+      ],
+      "others": []
+    },
+    {
+      "id": "nce62a9e9af",
+      "region": "world",
+      "cat": "tech",
+      "dramatic": false,
+      "top": null,
+      "title": "מחקר: ייתכן שבמאדים יש עדיין אזורים מתאימים לחיים",
+      "summary": "סקירה בכתב העת Science מתארת יותר מתריסר סוגי סביבות שהתאימו לחיים במאדים הקדום.",
+      "detail": "סקירה של חוקרים מאוניברסיטת קולורדו ומהרווארד, שפורסמה ב-Science, מתארת יותר מתריסר סוגי סביבות שהתאימו לחיים במאדים הקדום, לאורך לפחות שני מיליארד השנים הראשונות.\nציר הנטייה של מאדים משתנה בעד 15 מעלות, לעומת מעלה אחת בכדור הארץ, וזה גרם לתנודות אקלים חדות.\nלפי החוקרים, ייתכן שאזורים מבודדים, כמו מקומות שבהם קרח נמס גם היום, עדיין מתאימים לחיים. התשובה תלויה בהחזרת דגימות שאסף הרובר פרסברנס ובמשימות ממוקדות.",
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225728.htm",
+      "image": "https://www.sciencedaily.com/images/1920/frozen-lake-on-mars.webp",
+      "images": [
+        "https://www.sciencedaily.com/images/1920/frozen-lake-on-mars.webp"
+      ],
+      "published": "2026-12-19T12:00:00Z",
+      "batch": 1797796572571,
+      "tags": [
+        "מאדים",
+        "חלל",
+        "חיים מחוץ לכדור הארץ"
+      ],
+      "others": []
+    },
+    {
+      "id": "n038dba325a",
+      "region": "world",
+      "cat": "tech",
+      "dramatic": false,
+      "top": null,
+      "title": "Science: פריצת הדרך של 2026 היא מהפכת ה-AI במתמטיקה",
+      "summary": "כתב העת Science בחר בהשפעת הבינה המלאכותית על המתמטיקה כפריצת הדרך של השנה.",
+      "detail": "כתב העת Science בחר בהשפעה המהפכנית של הבינה המלאכותית על המתמטיקה כפריצת הדרך של שנת 2026.\nבין הסיבות צוינו טענות לפתרונות שהפיקו מערכות AI לבעיות מתמטיות מפורסמות, ובהן השערת רימן. לפי הדיווח, טענות אלה עדיין נבדקות בידי מתמטיקאים, ובמקרה אחד נמשכו כמה מאמרים.\nבין תשע פריצות הדרך הנוספות שנבחרו: עדויות לקיומו של הגלובול, חלקיק העשוי מגלואונים בלבד, ושעונים גרעיניים ראשונים.",
+      "source": "Xinhua",
+      "url": "https://english.news.cn/20261218/fdc6af9fcacf4010a7fdff5ebd8ec900/c.html",
+      "image": "https://english.news.cn/20261218/fdc6af9fcacf4010a7fdff5ebd8ec900/zxcode_20261218fdc6af9fcacf4010a7fdff5ebd8ec900.jpg",
+      "images": [
+        "https://english.news.cn/20261218/fdc6af9fcacf4010a7fdff5ebd8ec900/zxcode_20261218fdc6af9fcacf4010a7fdff5ebd8ec900.jpg"
+      ],
+      "published": "2026-12-18T07:33:45+08:00",
+      "batch": 1797796572571,
+      "tags": [
+        "בינה מלאכותית",
+        "מתמטיקה",
+        "פריצת דרך"
+      ],
+      "others": []
+    },
+    {
+      "id": "n41f17d2d55",
+      "region": "world",
+      "cat": "tech",
+      "dramatic": false,
+      "top": null,
+      "title": "חור האוזון מעל אנטארקטיקה נסגר אחרי עונה חריגה",
+      "summary": "חור האוזון של 2026 הגיע לשטח של 27.4 מיליון קמ\"ר, השלישי בגודלו מאז 1979, ונסגר ב-5 בדצמבר.",
+      "detail": "ארגון המטאורולוגיה העולמי (WMO) הודיע שחור האוזון מעל אנטארקטיקה נסגר בפתאומיות ב-5 בדצמבר.\nלפי שירות קופרניקוס, החור הגיע לשטח של 27.44 מיליון קמ\"ר, השלישי בגודלו מאז תחילת המדידות ב-1979. בנאס\"א הסבירו שמערבולת קוטבית חזקה במיוחד האריכה את הדלדול.\nלמרות זאת, המדענים מעריכים שההתאוששות ארוכת הטווח של שכבת האוזון נמשכת. בכנס בקיגאלי סוכם על 695 מיליון דולר לקרן הבינלאומית לשנים 2027-2029.",
+      "source": "WMO",
+      "url": "https://wmo.int/media/news/unusually-large-2026-antarctic-ozone-hole-closes",
+      "image": "https://wmo.int/sites/default/files/2026-12/Ozone%20hole.jpg",
+      "images": [
+        "https://wmo.int/sites/default/files/2026-12/Ozone%20hole.jpg",
+        "https://wmo.int/sites/default/files/styles/prose_1x/public/2026-12/Antarctic%20Ozone%20hole.jpg?itok=f9AB2_4R"
+      ],
+      "published": "2026-12-14T13:07:24+01:00",
+      "batch": 1797796572571,
+      "tags": [
+        "אוזון",
+        "אקלים",
+        "אנטארקטיקה"
+      ],
+      "others": []
     }
-   ]
-  },
-  {
-   "id": "ne0521e45f9",
-   "region": "world",
-   "cat": "sec",
-   "dramatic": false,
-   "top": null,
-   "title": "החות'ים פגעו בתחנת כוח בג'יזאן שבסעודיה",
-   "summary": "טיל פגע בתחנת כוח בדרום סעודיה וגרם להפסקות חשמל. הקואליציה הסעודית מאיימת בתגובה.",
-   "detail": "טיל ששוגר מתימן פגע בתחנת ייצור חשמל באזור ג'יזאן שבדרום סעודיה וגרם להפסקת חשמל לחלק מהצרכנים. לא היו נפגעים, ורוב הצרכנים חוברו מחדש.\nדובר הקואליציה בהנהגת סעודיה, טורקי אל-מאלכי, אמר שהתקיפות \"ייענו בתגובה\". מערכות ההגנה יירטו שני טילים בליסטיים ששוגרו לעבר מזרח המדינה.\nלפי רויטרס, החות'ים טענו מאוחר יותר שפגעו בשלוש תחנות כוח בג'יזאן, וכלי תקשורת שלהם דיווחו על תקיפות אוויריות בצנעא ובחודיידה.",
-   "source": "The National",
-   "url": "https://www.thenationalnews.com/news/gulf/2026/12/17/houthi-attack-disrupts-power-supplies-in-saudi-arabias-jazan-region/",
-   "image": "https://www.thenationalnews.com/resizer/v2/RUX27XNJCVDY5AT4OE7TUZCCIE.jpg?auth=f97285bafeac554b99ffbb4228f84c7ff5f0dea8cebeb616c7179d278c0ac61a&smart=true&width=1200&height=630",
-   "images": [
-    "https://www.thenationalnews.com/resizer/v2/RUX27XNJCVDY5AT4OE7TUZCCIE.jpg?auth=f97285bafeac554b99ffbb4228f84c7ff5f0dea8cebeb616c7179d278c0ac61a&smart=true&width=1200&height=630"
-   ],
-   "published": "2026-12-17T04:47:44Z",
-   "batch": 1797796572571,
-   "tags": [
-    "חות'ים",
-    "סעודיה",
-    "תימן"
-   ],
-   "others": []
-  },
-  {
-   "id": "n0be2d80c30",
-   "region": "world",
-   "cat": "tech",
-   "dramatic": false,
-   "top": null,
-   "title": "שתי מולקולות טבעיות כחלופה לאוזמפיק",
-   "summary": "חוקרי סטנפורד גילו בעזרת AI שני פפטידים שמדכאים תיאבון בבעלי חיים, בלי לפעול דרך מנגנון GLP-1.",
-   "detail": "צוותים בהובלת אוניברסיטת סטנפורד דיווחו על שני פפטידים טבעיים, BRP ו-BRP3, שמדכאים תיאבון בבעלי חיים בלי לפעול דרך מנגנון ה-GLP-1 של תרופות כמו אוזמפיק.\nאלגוריתם בינה מלאכותית סרק 20 אלף גנים אנושיים וצמצם אותם ל-373 מועמדים. בעכברים ובחזירים ננסיים הפחית BRP את צריכת המזון בעד 50% בשעה שלאחר המתן.\nעכברים שמנים שקיבלו את החומר במשך 14 יום ירדו במשקל, בעיקר בשומן, בזמן שקבוצת הביקורת עלתה.\nהממצאים הם בבעלי חיים בלבד, והחוקרים מדגישים שהבטיחות והיעילות בבני אדם עדיין לא ידועות.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm",
-   "image": "",
-   "images": [],
-   "published": "2026-12-20T12:00:00Z",
-   "batch": 1797796572571,
-   "tags": [
-    "רפואה",
-    "השמנה",
-    "בינה מלאכותית"
-   ],
-   "others": []
-  },
-  {
-   "id": "nada98ff0ad",
-   "region": "world",
-   "cat": "tech",
-   "dramatic": false,
-   "top": null,
-   "title": "מפת המסה הרגישה ביותר של היקום, מהקוטב הדרומי",
-   "summary": "טלסקופ הקוטב הדרומי מיפה את התפלגות החומר ביקום בעזרת עדשות כבידה של קרינת הרקע הקוסמית.",
-   "detail": "צוות בינלאומי של 30 מוסדות פרסם את מפת המסה הרגישה ביותר עד כה, המבוססת על עדשות כבידה של קרינת הרקע הקוסמית, ה\"זוהר\" שנותר מהמפץ הגדול.\nהמפה מכסה כ-1,500 מעלות רבועות ומבוססת על נתוני 2019-2020 של טלסקופ הקוטב הדרומי. התוצאות תואמות את מדידות לוויין פלאנק וטלסקופ אטקמה.\nהמטרה הבאה היא למדוד את מסת הנייטרינו ולחפש גלי כבידה קדומים, ונתונים של שש שנים נוספות נמצאים בניתוח.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
-   "image": "https://www.sciencedaily.com/images/1920/south-pole-telescope-blue.webp",
-   "images": [
-    "https://www.sciencedaily.com/images/1920/south-pole-telescope-blue.webp"
-   ],
-   "published": "2026-12-19T12:00:00Z",
-   "batch": 1797796572571,
-   "tags": [
-    "אסטרונומיה",
-    "קוסמולוגיה",
-    "חומר אפל"
-   ],
-   "others": []
-  },
-  {
-   "id": "nce62a9e9af",
-   "region": "world",
-   "cat": "tech",
-   "dramatic": false,
-   "top": null,
-   "title": "מחקר: ייתכן שבמאדים יש עדיין אזורים מתאימים לחיים",
-   "summary": "סקירה בכתב העת Science מתארת יותר מתריסר סוגי סביבות שהתאימו לחיים במאדים הקדום.",
-   "detail": "סקירה של חוקרים מאוניברסיטת קולורדו ומהרווארד, שפורסמה ב-Science, מתארת יותר מתריסר סוגי סביבות שהתאימו לחיים במאדים הקדום, לאורך לפחות שני מיליארד השנים הראשונות.\nציר הנטייה של מאדים משתנה בעד 15 מעלות, לעומת מעלה אחת בכדור הארץ, וזה גרם לתנודות אקלים חדות.\nלפי החוקרים, ייתכן שאזורים מבודדים, כמו מקומות שבהם קרח נמס גם היום, עדיין מתאימים לחיים. התשובה תלויה בהחזרת דגימות שאסף הרובר פרסברנס ובמשימות ממוקדות.",
-   "source": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215225728.htm",
-   "image": "https://www.sciencedaily.com/images/1920/frozen-lake-on-mars.webp",
-   "images": [
-    "https://www.sciencedaily.com/images/1920/frozen-lake-on-mars.webp"
-   ],
-   "published": "2026-12-19T12:00:00Z",
-   "batch": 1797796572571,
-   "tags": [
-    "מאדים",
-    "חלל",
-    "חיים מחוץ לכדור הארץ"
-   ],
-   "others": []
-  },
-  {
-   "id": "n038dba325a",
-   "region": "world",
-   "cat": "tech",
-   "dramatic": false,
-   "top": null,
-   "title": "Science: פריצת הדרך של 2026 היא מהפכת ה-AI במתמטיקה",
-   "summary": "כתב העת Science בחר בהשפעת הבינה המלאכותית על המתמטיקה כפריצת הדרך של השנה.",
-   "detail": "כתב העת Science בחר בהשפעה המהפכנית של הבינה המלאכותית על המתמטיקה כפריצת הדרך של שנת 2026.\nבין הסיבות צוינו טענות לפתרונות שהפיקו מערכות AI לבעיות מתמטיות מפורסמות, ובהן השערת רימן. לפי הדיווח, טענות אלה עדיין נבדקות בידי מתמטיקאים, ובמקרה אחד נמשכו כמה מאמרים.\nבין תשע פריצות הדרך הנוספות שנבחרו: עדויות לקיומו של הגלובול, חלקיק העשוי מגלואונים בלבד, ושעונים גרעיניים ראשונים.",
-   "source": "Xinhua",
-   "url": "https://english.news.cn/20261218/fdc6af9fcacf4010a7fdff5ebd8ec900/c.html",
-   "image": "https://english.news.cn/20261218/fdc6af9fcacf4010a7fdff5ebd8ec900/zxcode_20261218fdc6af9fcacf4010a7fdff5ebd8ec900.jpg",
-   "images": [
-    "https://english.news.cn/20261218/fdc6af9fcacf4010a7fdff5ebd8ec900/zxcode_20261218fdc6af9fcacf4010a7fdff5ebd8ec900.jpg"
-   ],
-   "published": "2026-12-18T07:33:45+08:00",
-   "batch": 1797796572571,
-   "tags": [
-    "בינה מלאכותית",
-    "מתמטיקה",
-    "פריצת דרך"
-   ],
-   "others": []
-  },
-  {
-   "id": "n41f17d2d55",
-   "region": "world",
-   "cat": "tech",
-   "dramatic": false,
-   "top": null,
-   "title": "חור האוזון מעל אנטארקטיקה נסגר אחרי עונה חריגה",
-   "summary": "חור האוזון של 2026 הגיע לשטח של 27.4 מיליון קמ\"ר, השלישי בגודלו מאז 1979, ונסגר ב-5 בדצמבר.",
-   "detail": "ארגון המטאורולוגיה העולמי (WMO) הודיע שחור האוזון מעל אנטארקטיקה נסגר בפתאומיות ב-5 בדצמבר.\nלפי שירות קופרניקוס, החור הגיע לשטח של 27.44 מיליון קמ\"ר, השלישי בגודלו מאז תחילת המדידות ב-1979. בנאס\"א הסבירו שמערבולת קוטבית חזקה במיוחד האריכה את הדלדול.\nלמרות זאת, המדענים מעריכים שההתאוששות ארוכת הטווח של שכבת האוזון נמשכת. בכנס בקיגאלי סוכם על 695 מיליון דולר לקרן הבינלאומית לשנים 2027-2029.",
-   "source": "WMO",
-   "url": "https://wmo.int/media/news/unusually-large-2026-antarctic-ozone-hole-closes",
-   "image": "https://wmo.int/sites/default/files/2026-12/Ozone%20hole.jpg",
-   "images": [
-    "https://wmo.int/sites/default/files/2026-12/Ozone%20hole.jpg",
-    "https://wmo.int/sites/default/files/styles/prose_1x/public/2026-12/Antarctic%20Ozone%20hole.jpg?itok=f9AB2_4R"
-   ],
-   "published": "2026-12-14T13:07:24+01:00",
-   "batch": 1797796572571,
-   "tags": [
-    "אוזון",
-    "אקלים",
-    "אנטארקטיקה"
-   ],
-   "others": []
-  }
- ]
+  ]
 }
