@@ -97,7 +97,7 @@ function renderTop() {
 function renderDrama() {
   const items = live().filter((i) => i.dramatic && !P.hidden.includes(i.id)).sort((a, b) => when(b) - when(a));
   P.seen.drama = Date.now(); save(); dot();
-  const note = `<div class="quiet"><b>כשאין חדשות דרמטיות</b>הלשונית נשארת שקטה, בלי נקודה. בדיקה לאירועים דרמטיים רצה כל חצי שעה${D.dramaCheck ? ", האחרונה ב-" + esc(hm(D.dramaCheck)) : ""}.</div>`;
+  const note = `<div class="quiet"><b>כשאין חדשות דרמטיות</b>הלשונית נשארת שקטה, בלי נקודה. בדיקה לאירועים דרמטיים רצה כל שעה${D.dramaCheck ? ", האחרונה ב-" + esc(hm(D.dramaCheck)) : ""}.</div>`;
   if (!items.length) return note;
   return `<div class="lh">ידיעות דרמטיות מהארץ ומהעולם</div>` + items.map((it) => `<button class="row" data-open="${esc(it.id)}">
     <div class="rimg" style="background:var(--dram)">${img(it.image, "!")}</div>
