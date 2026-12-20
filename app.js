@@ -166,7 +166,7 @@ function render(keepScroll) {
   if (chat) { m.className = "wall"; m.innerHTML = renderChat(); }
   else {
     m.className = "";
-    setHeader("החדשות שלי", "", false);
+    setHeader("בקצרה", "", false);
     m.innerHTML = view === "top" ? renderTop() : view === "drama" ? renderDrama() : view === "me" ? renderMe() : renderList(view);
   }
   if (keepScroll) m.scrollTop = y;
