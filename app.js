@@ -19,6 +19,9 @@ let P = { cats: {}, tags: {}, src: {}, hidden: [], seen: {}, fs: 16 };
 try { const s = JSON.parse(localStorage.getItem("np") || "null"); if (s) P = Object.assign(P, s); } catch (e) {}
 const save = () => { try { localStorage.setItem("np", JSON.stringify(P)); } catch (e) {} };
 document.documentElement.style.setProperty("--fs", P.fs + "px");
+const THEMES = { light: "בהיר", dark: "כהה", auto: "לפי הטלפון" };
+if (!P.theme) P.theme = "light";
+document.documentElement.dataset.theme = P.theme;
 
 const catName = (it) => (it.cat === "jew" && it.region === "world" ? JEW_WORLD : (CATS[it.cat] || CATS.flash)[0]);
 const catName2 = (r, c) => (c === "jew" && r === "world" ? JEW_WORLD : CATS[c][0]);
@@ -118,6 +121,7 @@ function renderMe() {
     <div class="lh">נושאים שמעניינים אותך (לחיצה מוחקת)</div><div class="chips">${up}</div>
     <div class="lh">פחות מעניין אותך (לחיצה מוחקת)</div><div class="chips">${dn}</div>
     <div class="lh">התאמה אישית</div><div class="mset">
+      <button data-act="theme">מצב תצוגה<b>${THEMES[P.theme] || "בהיר"}</b></button>
       <button data-act="font">גודל כתב<b>${P.fs >= 18 ? "גדול" : "רגיל"}</b></button>
       <button data-act="hidden">ידיעות שהסתרתי<b>${P.hidden.length}</b></button>
       <button data-act="reset" id="reset">להתחיל ללמוד מחדש<b>איפוס</b></button>
@@ -201,11 +205,12 @@ document.addEventListener("click", (e) => {
   const act = e.target.closest("[data-act]");
   if (act) {
     const k = act.dataset.act;
+    if (k === "theme") { const o = ["light", "dark", "auto"]; P.theme = o[(o.indexOf(P.theme) + 1) % 3]; document.documentElement.dataset.theme = P.theme; save(); render(true); }
     if (k === "font") { P.fs = P.fs >= 18 ? 16 : 18; document.documentElement.style.setProperty("--fs", P.fs + "px"); save(); render(true); }
     if (k === "hidden") { P.hidden = []; save(); render(true); toast("כל הידיעות שהוסתרו חזרו"); }
     if (k === "reset") {
       if (act.dataset.arm !== "1") { act.dataset.arm = "1"; act.querySelector("b").textContent = "לחץ שוב לאישור"; return; }
-      P = { cats: {}, tags: {}, src: {}, hidden: [], seen: P.seen, fs: P.fs }; save(); render(true); toast("התחלתי ללמוד מחדש");
+      P = { cats: {}, tags: {}, src: {}, hidden: [], seen: P.seen, fs: P.fs, theme: P.theme }; save(); render(true); toast("התחלתי ללמוד מחדש");
     }
     return;
   }
