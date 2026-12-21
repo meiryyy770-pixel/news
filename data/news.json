@@ -1,8 +1,36 @@
 {
  "updated": 1797854451126,
  "next": 1797875220000,
- "dramaCheck": 1797870132255,
+ "dramaCheck": 1797880929939,
  "items": [
+  {
+   "id": "nacc3ca48f9",
+   "region": "world",
+   "cat": "sec",
+   "dramatic": true,
+   "top": null,
+   "title": "דיווח: ארה\"ב תקפה רכב בעיראק; מפקד מיליציה ואיראנים נהרגו",
+   "summary": "רכב הותקף מהאוויר בדרום עיראק, ולפי הדיווחים נהרגו ארבעה בני אדם, בהם מפקד בכתאיב חיזבאללה ואיראנים. גורם אמריקאי אמר שארה\"ב עומדת מאחורי התקיפה.",
+   "detail": "הרכב עלה באש ביום שני בערב בכביש מהיר במחוז ד'י קאר שבדרום עיראק. גורם עיראקי אמר לסוכנות AFP שמל\"ט תקף את הרכב והרג מפקד בכתאיב חיזבאללה, מיליציה הנתמכת בידי איראן. הקונסול הכללי של איראן בבצרה אישר ששלושה אזרחים איראנים נהרגו. גורמים אמריקאים אמרו לאקסיוס ולאל-ערבייה, בעילום שם, שארה\"ב ביצעה את התקיפה. הדיווחים על מספר ההרוגים אינם אחידים, והרשויות בעיראק הקימו צוות חקירה.",
+   "source": "Arab News",
+   "url": "https://arabnews.com/middle-east/iraq-investigates-car-fire-that-killed-4-amid-reports-of-drone-strike-3017316",
+   "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797875202373-c99866f198b555cf.png",
+   "images": [],
+   "published": "2026-12-21T18:32:19Z",
+   "batch": 1797880929939,
+   "tags": [
+    "עיראק",
+    "איראן",
+    "ארה\"ב"
+   ],
+   "others": [
+    {
+     "source": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog_entry/us-was-behind-drone-strike-in-iraq-american-official-says/",
+     "line": "גורם אמריקאי: ארה\"ב עומדת מאחורי תקיפת המל\"ט"
+    }
+   ]
+  },
   {
    "id": "n540d10be88",
    "region": "world",
