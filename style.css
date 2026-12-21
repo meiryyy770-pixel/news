@@ -5,7 +5,7 @@
   --fs:16px;
 }
 @media (prefers-color-scheme:dark){:root{
-  --bg:#1A1612;--surf:#26201A;--ink:#EFE7DC;--mute:#B0A291;--bar:#2D2C2C;--onbar:#EFE7DC;--acc:#E0B871;--onacc:#1A1612;
+  --bg:#1A1612;--surf:#26201A;--ink:#EFE7DC;--mute:#B0A291;--bar:#425566;--onbar:#FFFFFF;--acc:#E0B871;--onacc:#1A1612;
   --dram:#D1688F;--wall:#14110E;--line:#3E3831;--chip:#352F28;
   --c1:#ECA589;--c2:#28CBFB;--c3:#3DD0BF;--c4:#7787D1;--c5:#9B933D;
 }}
