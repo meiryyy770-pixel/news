@@ -1,8 +1,548 @@
 {
-  "updated": 1797919144255,
-  "next": 1797940020000,
+  "updated": 1797940923768,
+  "next": 1797961620000,
   "dramaCheck": 1797934870759,
   "items": [
+    {
+      "id": "nda01ee4cb5",
+      "region": "il",
+      "cat": "sec",
+      "dramatic": false,
+      "top": 2,
+      "title": "איזנקוט מהמטוס: דיון דחוף בוועדת המשנה על פקודת התקיפה באיראן",
+      "summary": "בדרכו לפגישה עם טראמפ הורה ראש הממשלה גדי איזנקוט לכנס בדחיפות את ועדת המשנה למודיעין כדי לברר את העובדות. הוא קרא להפסיק את העיסוק הפומבי, ש\"משרת את אויבנו\".",
+      "detail": "איזנקוט פנה מתוך מטוס \"כנף ציון\" ליו\"ר ועדת החוץ והביטחון וביקש לזמן דיון דחוף בוועדת המשנה למודיעין.\nהבקשה באה אחרי שנתניהו טען כי הורה לצה\"ל להיערך לתקיפה באיראן בתוך ימים, ושהפקודה בוטלה בכתב אחרי חילופי השלטון. מפלגת ישר הכחישה וכינתה את הטענות שקר.\nח\"כ ירון ברדוגו מהליכוד טען ב-103FM שהמבצע תוכנן ימים רבים לפני השבעת הממשלה, ושהנחיה לפעול באיראן גם בלי האמריקאים ניתנה ב-9 בדצמבר.\nהמחלוקת מעיבה על הפגישה עם טראמפ במאר-א-לאגו, שנקבעה לחצות בשעון ישראל, ובה איראן צפויה להיות הנושא המרכזי.",
+      "source": "מעריב",
+      "url": "https://www.maariv.co.il/breaking-news/article-1401338",
+      "image": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1177244",
+      "images": [
+        "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1177244"
+      ],
+      "published": "2026-12-22T11:18:00+00:00",
+      "batch": 1797940923768,
+      "tags": [
+        "איזנקוט",
+        "איראן",
+        "ועדת המשנה"
+      ],
+      "others": [
+        {
+          "source": "מעריב (103FM)",
+          "url": "https://www.maariv.co.il/news/politics/article-1401318",
+          "line": "ברדוגו: ההנחיה לפעול באיראן ניתנה ב-9 בדצמבר, לפני ההשבעה"
+        },
+        {
+          "source": "ynet",
+          "url": "https://www.ynet.co.il/news/article/bkir8xvbqx",
+          "line": "נתניהו: יש מסמך ביטול כתוב של פקודת התקיפה"
+        },
+        {
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-22-2026/",
+          "line": "ליברמן ימלא את מקום ראש הממשלה בזמן הביקור בארה\"ב"
+        }
+      ]
+    },
+    {
+      "id": "n303c51022f",
+      "region": "il",
+      "cat": "flash",
+      "dramatic": false,
+      "top": 5,
+      "title": "מתפרעים כיתרו מונית בירושלים; הנוסעת צעקה: \"תנו לעבור, אני יהודייה\"",
+      "summary": "סרטון מירושלים מראה צעירים מקיפים מונית עם נהג ערבי ונוסעת יהודייה. הם נתנו לרכב לעבור רק אחרי שצעקה שהיא בהריון וצריכה להגיע לבית חולים.",
+      "detail": "האירוע תועד במוצאי שבת בירושלים, על רקע ההפגנות של מחנה הימין נגד הממשלה.\nנהג המונית נשמע אומר \"יש לי פה נוסעת, זה לא בסדר\", ומישהו מהקהל צועק \"יש פה שני ערבים\".\nלפי הדיווח, ההפגנות שנתניהו קורא להן כמעט מדי יום הידרדרו לפרעות נגד אזרחים ערבים, שוטרים ועיתונאים, עם קריאות \"מוות לערבים\".\nהאלימות מעוררת גינויים רחבים, גם מתוך מחנה הימין.",
+      "source": "Times of Israel",
+      "url": "https://www.timesofisrael.com/liveblog_entry/footage-shows-anti-arab-rioters-surrounding-taxi-in-jerusalem-passenger-shouts-let-me-through-im-jewish/",
+      "image": "",
+      "images": [],
+      "published": "2026-12-22T10:29:00+00:00",
+      "batch": 1797940923768,
+      "tags": [
+        "ירושלים",
+        "הפגנות",
+        "אלימות"
+      ],
+      "others": [
+        {
+          "source": "Jerusalem Post",
+          "url": "https://jpost.com/israel-news/article-918986",
+          "line": "דיווח נוסף על חסימת האישה בידי ההמון"
+        }
+      ]
+    },
+    {
+      "id": "nf6c6c95a9a",
+      "region": "il",
+      "cat": "sec",
+      "dramatic": false,
+      "top": null,
+      "title": "בן גביר מגנה את האלימות בהפגנות: \"נשתק את המדינה, אבל לא מרימים ידיים\"",
+      "summary": "ח\"כ איתמר בן גביר גינה את האלימות בהפגנות הימין, אך הבטיח להמשיך לתמוך בחסימות כבישים.",
+      "detail": "בפוסט ב-X כתב בן גביר שתקיפת שוטרים, עיתונאים או ערבים אינה מחאה.\nהוא גינה סרטון שבו נראה ניסיון ליידות אבנים על רכב, \"בין אם יושביו יהודים ובין אם ערבים\".\nעם זאת, הוא הדגיש שימשיך לגבות חסימות כבישים כחלק מהמאבק בממשלה.\nהגינוי מגיע אחרי כמה לילות של עימותים קשים, עשרות שוטרים פצועים ופגיעה בעיתונאים.",
+      "source": "מעריב",
+      "url": "https://www.maariv.co.il/breaking-news/article-1401306",
+      "image": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1176809",
+      "images": [
+        "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1176809",
+        "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,w_881,h_496/1176809"
+      ],
+      "published": "2026-12-22T10:09:00+00:00",
+      "batch": 1797940923768,
+      "tags": [
+        "בן גביר",
+        "הפגנות",
+        "אלימות"
+      ],
+      "others": []
+    },
+    {
+      "id": "n413566e063",
+      "region": "il",
+      "cat": "flash",
+      "dramatic": false,
+      "top": null,
+      "title": "בן 16 חשוד שהשליך בקבוק תבערה על שוטרים בירושלים",
+      "summary": "בית המשפט האריך ביום את מעצרו של נער בן 16 החשוד שייצר והשליך בקבוק תבערה לעבר שוטרים בכניסה לירושלים.",
+      "detail": "האירוע התרחש בהתפרעויות האלימות בלילה שבין שני לשלישי בכניסה לעיר.\nהמשטרה עצרה חמישה חשודים, חלקם קטינים, בחשד ליידוי אבנים והשלכת בקבוקי תבערה, וביקשה להאריך את מעצרם של ארבעה.\nהמשטרה פרסמה תיעוד של התקיפה.",
+      "source": "מעריב",
+      "url": "https://www.maariv.co.il/breaking-news/article-1401325",
+      "image": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1178469",
+      "images": [
+        "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1178469"
+      ],
+      "published": "2026-12-22T10:47:00+00:00",
+      "batch": 1797940923768,
+      "tags": [
+        "ירושלים",
+        "משטרה",
+        "בקבוק תבערה"
+      ],
+      "others": []
+    },
+    {
+      "id": "nb4b0effd53",
+      "region": "il",
+      "cat": "flash",
+      "dramatic": false,
+      "top": null,
+      "title": "אחרי שמונה שנים: נפתחה הכניסה החדשה לתחנת הרכבת בירושלים",
+      "summary": "לובי זכוכית חדש מול בנייני האומה נפתח בתחנת יצחק נבון. העלות: כ-40 מיליון שקל.",
+      "detail": "בכניסה החדשה ארבע מעליות ומדרגות נעות, והיא תתחבר לחניון התת-קרקעי שז\"ר שייפתח בחודשים הקרובים.\nמאז פתיחת התחנה לפני שמונה שנים עברו בה יותר מ-50 מיליון נוסעים.\nחלק מהמתקנים, ובהם המעליות, עדיין בהפעלה ניסיונית.",
+      "source": "מעריב",
+      "url": "https://www.maariv.co.il/news/israel/article-1401268",
+      "image": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1178383",
+      "images": [
+        "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1178383",
+        "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_400,w_711/1178384"
+      ],
+      "published": "2026-12-22T08:39:00+00:00",
+      "batch": 1797940923768,
+      "tags": [
+        "רכבת",
+        "ירושלים",
+        "תחבורה"
+      ],
+      "others": []
+    },
+    {
+      "id": "n735c13be7a",
+      "region": "il",
+      "cat": "econ",
+      "dramatic": false,
+      "top": null,
+      "title": "ירידות בבורסת ת\"א; מדד הבנקים מטפס והדולר עולה ל-3.33 שקלים",
+      "summary": "המסחר בתל אביב מתנהל בירידות, בזמן שמדד הבנקים עולה. הדולר מתחזק ב-0.16% ל-3.33 שקלים.",
+      "detail": "המסחר מתנהל על רקע המתיחות הפוליטית והמחאות האלימות, והחשש של מנהלי ההשקעות מהשפעתן על השוק.\nבמקביל, ההחמרה בהגבלות הייצוא האמריקאיות על שבבים לסין מכבידה על מניות השבבים בעולם.",
+      "source": "TheMarker",
+      "url": "https://www.themarker.com/markets/2026-12-22/ty-article-live/000001a2-9cb0-d3ee-a9eb-bfb5ea140000",
+      "image": "",
+      "images": [],
+      "published": "2026-12-22T09:00:00+00:00",
+      "batch": 1797940923768,
+      "tags": [
+        "בורסה",
+        "דולר",
+        "בנקים"
+      ],
+      "others": []
+    },
+    {
+      "id": "n93da39f3f5",
+      "region": "il",
+      "cat": "econ",
+      "dramatic": false,
+      "top": null,
+      "title": "50 אלף שקל בחודש למילואימניק: המחיר של אי-גיוס החרדים",
+      "summary": "פרופ' דן בן דוד מעריך שכל מילואימניק עולה למדינה כ-50 אלף שקל בחודש, בתשלומים בלבד.",
+      "detail": "בן דוד, נשיא מרכז שורש, ציטט ב-103FM מסמך של אגף התקציבים: עלות המילואים מאז תחילת המלחמה מוערכת בכ-170 מיליארד שקל.\nלדבריו, רבע מתלמידי כיתה א' כיום חרדים, וחלקם באוכלוסייה מוכפל כל 25 שנה.\nהדברים נאמרו על רקע אישור מתווה חוק השירות בממשלה והוויכוח על השלכותיו הכלכליות.",
+      "source": "מעריב",
+      "url": "https://www.maariv.co.il/news/politics/article-1401251",
+      "image": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1169714",
+      "images": [
+        "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1169714",
+        "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,w_881,h_496/1169714"
+      ],
+      "published": "2026-12-22T08:21:00+00:00",
+      "batch": 1797940923768,
+      "tags": [
+        "מילואים",
+        "גיוס",
+        "תקציב"
+      ],
+      "others": []
+    },
+    {
+      "id": "n33949fc6f7",
+      "region": "il",
+      "cat": "econ",
+      "dramatic": false,
+      "top": null,
+      "title": "ועדת הכספים אישרה 8.2 מיליארד שקל לביטחון; 41 מיליון לאבטחה ול\"כנף ציון\"",
+      "summary": "ועדת הכספים בראשות יצחק פינדרוס אישרה העברה של 8.2 מיליארד שקל לתקציב הביטחון. תקציב הביטחון ל-2026 מגיע ל-143 מיליארד שקל.",
+      "detail": "מתוך הסכום, 4.75 מיליארד שקל מגדילים את תקציב הביטחון, 2.65 מיליארד מיועדים להפחתת חוב ו-300 מיליון ליישום המלצות ועדת מור-יוסף.\n41 מיליון שקל מועברים למשרד ראש הממשלה לאבטחה, כולל של ראשי ממשלה לשעבר, ולהפעלת מטוס \"כנף ציון\".\nעוד נוספו 144.5 מיליון שקל לתקציב משרד ראש הממשלה, מהם 10 מיליון לקמפיינים בינלאומיים של מערך ההסברה.",
+      "source": "ynet",
+      "url": "https://www.ynet.co.il/economy/article/hj02r58b7g",
+      "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/BJ007hwFxme/BJ007hwFxme_92_118_642_362_0_large.jpg",
+      "images": [
+        "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/BJ007hwFxme/BJ007hwFxme_92_118_642_362_0_large.jpg"
+      ],
+      "published": "2026-12-21T12:40:53+00:00",
+      "batch": 1797940923768,
+      "tags": [
+        "ועדת הכספים",
+        "תקציב הביטחון",
+        "פינדרוס"
+      ],
+      "others": []
+    },
+    {
+      "id": "n0a52d296dd",
+      "region": "il",
+      "cat": "jew",
+      "dramatic": false,
+      "top": null,
+      "title": "בדרך לברית של אחיינו: בן ישיבה נעצר והועבר למשטרה הצבאית",
+      "summary": "תלמיד ישיבת אור החיים נעצר ליד פרדס חנה בידי שוטרי תנועה והועבר למשטרה הצבאית, יום אחרי אישור מתווה הגיוס.",
+      "detail": "הבחור נעצר ביום שני בערב ונמסר למשטרה הצבאית בתחנת זכרון יעקב, כשהיה בדרכו לברית של אחיינו למחרת בבוקר.\nארגון \"נותנים גב\" מעניק לו סיוע משפטי.\nבנוסח הסופי של החלטת הממשלה נמחק סעיף הקפאת המעצרים. ליועמ\"ש יש 21 יום לקבוע סדרי עדיפויות לאכיפה, ובינתיים המעצרים נמשכים.",
+      "source": "כיכר השבת",
+      "url": "https://www.kikar.co.il/israel-news/yeshiva-student-arrested-military-police",
+      "image": "https://i.kikar.co.il/2026/12/21/613457d0-fd74-11f1-a338-db5b8b4c3dc1__h337_w507.webp?width=1200&quality=80&format=jpeg&aspect_ratio=1200%3A630",
+      "images": [
+        "https://i.kikar.co.il/2026/12/21/613457d0-fd74-11f1-a338-db5b8b4c3dc1__h337_w507.webp?width=1200&quality=80&format=jpeg&aspect_ratio=1200%3A630"
+      ],
+      "published": "2026-12-21T19:27:00+00:00",
+      "batch": 1797940923768,
+      "tags": [
+        "בני ישיבות",
+        "מעצרים",
+        "גיוס"
+      ],
+      "others": []
+    },
+    {
+      "id": "n825877f904",
+      "region": "world",
+      "cat": "flash",
+      "dramatic": false,
+      "top": null,
+      "title": "האו\"ם: קתרין פולארד תכהן כמזכ\"לית זמנית",
+      "summary": "מועצת הביטחון בחרה בפקידה הבכירה קתרין פולארד מגיאנה לכהן כממלאת מקום המזכ\"ל, אחרי שנכשלה בבחירת מחליף לגוטרש.",
+      "detail": "פולארד, בת 66, תכהן מ-1 בינואר עד 28 בפברואר, ואפשר יהיה להאריך את כהונתה. כהונתו של אנטוניו גוטרש מסתיימת ב-31 בדצמבר.\nהמועצה נכשלה ב-11 הצבעות מאז יולי. רבקה גרינשפן הובילה בהצבעות הניסיון, ולנה נוסייבה מאיחוד האמירויות הגיעה שנייה.\nזו הפעם הראשונה מאז 1961 שהמועצה לא מצליחה לבחור מזכ\"ל בזמן. העצרת הכללית מאשרת את המינוי.",
+      "source": "AP",
+      "url": "https://ktar.com/national-news/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader",
+      "image": "https://ktar.com/wp-content/uploads/2026/12/Kosovo_UN_Expulsions_917_-2.jpg",
+      "images": [
+        "https://ktar.com/wp-content/uploads/2026/12/Kosovo_UN_Expulsions_917_-2.jpg"
+      ],
+      "published": "2026-12-21T20:00:00+00:00",
+      "batch": 1797940923768,
+      "tags": [
+        "האו\"ם",
+        "מזכ\"ל",
+        "גוטרש"
+      ],
+      "others": [
+        {
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-22-2026/",
+          "line": "פולארד תהיה האישה הראשונה בראשות האו\"ם"
+        }
+      ]
+    },
+    {
+      "id": "nfef99babfa",
+      "region": "world",
+      "cat": "sec",
+      "dramatic": false,
+      "top": null,
+      "title": "זלנסקי אישר מבצעי תקיפה חדשים עמוק ברוסיה",
+      "summary": "נשיא אוקראינה אישר מבצעים חדשים נגד מטרות אסטרטגיות בתוך רוסיה, אחרי פגישה עם בכירי מערכת הביטחון.",
+      "detail": "זלנסקי לא פירט כמה מטרות יותקפו, ואמר בקצרה: \"אישרתי מבצעים חדשים\".\nלפי המפקד העליון מיכאילו דרפטיי, מאז אוגוסט הושמדו או נפגעו לפחות 13 משגרי טילים בליסטיים רוסיים, והתקיפות לטווח ארוך קיצצו 57% מכושר הזיקוק של רוסיה.\nלצבא האוקראיני רשימה של 123 מטרות קריטיות ועוד 500 לתקיפות עתידיות.",
+      "source": "Kyiv Independent",
+      "url": "https://kyivindependent.com/zelensky-approves-new-long-range-strikes-against-russia/",
+      "image": "https://assets.kyivindependent.com/content/images/2026/12/ze_20261221-193958_20261221-194331-16x9.jpg",
+      "images": [
+        "https://assets.kyivindependent.com/content/images/2026/12/ze_20261221-193958_20261221-194331-16x9.jpg"
+      ],
+      "published": "2026-12-21T19:43:47+00:00",
+      "batch": 1797940923768,
+      "tags": [
+        "אוקראינה",
+        "רוסיה",
+        "זלנסקי"
+      ],
+      "others": []
+    },
+    {
+      "id": "n9e686783fd",
+      "region": "world",
+      "cat": "sec",
+      "dramatic": false,
+      "top": null,
+      "title": "ארה\"ב אישרה לסעודיה עסקה של 12 מיליארד דולר ללווייני התרעה מטילים",
+      "summary": "מחלקת המדינה אישרה מכירה אפשרית לסעודיה של מערכות ביטחון ולוויינות בשווי 12 מיליארד דולר, כולל לווייני התרעה מטילים בליסטיים.",
+      "detail": "העסקה כוללת לווייני התרעה מפני טילים בליסטיים ותחנות קרקע לשליטה בלוויינים. ההודעה לקונגרס נמסרה ב-18 בדצמבר.\nהאישור מגיע בזמן שסעודיה מותקפת שוב ושוב בידי החות'ים, כולל המתקפה על נמל ג'יזאן שבה נהרג עובד.\nבמקביל, משמרות המהפכה הודיעו שתקפו סוללת פטריוט אמריקנית בבסיס עלי אל-סאלם בכווית.",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/uae/middle-east-war-iran-claims-strike-on-us-base-in-kuwait-saudi-port-attack-kills-one-1.500792090",
+      "image": "https://media.assettype.com/gulfnews%2F2026-07-21%2Ff3bx2mn8%2F20260318011.JPG?rect=0%2C27%2C450%2C236&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "images": [
+        "https://media.assettype.com/gulfnews%2F2026-07-21%2Ff3bx2mn8%2F20260318011.JPG?rect=0%2C27%2C450%2C236&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+      ],
+      "published": "2026-12-22T04:20:00+00:00",
+      "batch": 1797940923768,
+      "tags": [
+        "סעודיה",
+        "ארה\"ב",
+        "נשק"
+      ],
+      "others": []
+    },
+    {
+      "id": "n5ddcb0644b",
+      "region": "world",
+      "cat": "sec",
+      "dramatic": false,
+      "top": null,
+      "title": "ראש ממשלת לבנון לחיזבאללה: העמידו את סוגיית הנשק למשאל עם",
+      "summary": "נוואף סלאם קרא לחיזבאללה להעמיד את שאלת הנשק שלו להכרעה במשאל עם לאומי. במקביל הודיע הצבא האמריקני שהסיט 174 ספינות במסגרת המצור על נמלי איראן.",
+      "detail": "קריאתו של סלאם מגיעה אחרי עצרת הענק של חיזבאללה בביירות והאירועים האלימים שבאו אחריה.\nבמפרץ דיווח הצבא האמריקני שהסיט 174 ספינות מסחריות, השבית שבע נוספות והתיר מעבר ל-122 ספינות מטעמים הומניטריים.\nהקואליציה בהובלת סעודיה תקפה מחסני אספקה ואתרי גיוס של החות'ים במחוז תעז.",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/uae/middle-east-war-houthis-attack-saudi-port-as-two-ships-hit-in-strait-of-hormuz-1.500790905",
+      "image": "https://media.assettype.com/gulfnews%2F2026-12-18%2Fam2z9uh3%2Fnewsml_afp_com_20261218T215322Z_doc_e2yv92r.jpeg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "images": [
+        "https://media.assettype.com/gulfnews%2F2026-12-18%2Fam2z9uh3%2Fnewsml_afp_com_20261218T215322Z_doc_e2yv92r.jpeg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+        "https://media.assettype.com/gulfnews%2F2026-12-21%2Fdd19gr6p%2FUSS-George-W.-Bush.jpeg?w=480&auto=format%2Ccompress&fit=max"
+      ],
+      "published": "2026-12-22T01:28:00+00:00",
+      "batch": 1797940923768,
+      "tags": [
+        "לבנון",
+        "חיזבאללה",
+        "מצור"
+      ],
+      "others": []
+    },
+    {
+      "id": "n4b6c445d3a",
+      "region": "world",
+      "cat": "econ",
+      "dramatic": false,
+      "top": null,
+      "title": "וול סטריט: עלייה רביעית ברציפות; תשואת האג\"ח ל-10 שנים מעל 5%",
+      "summary": "S&P 500 עלה ב-0.7% ל-7,349 נקודות, הרצף הארוך ביותר מאז אוקטובר. הנפט התייצב סביב 90 דולר לחבית.",
+      "detail": "הדאו ג'ונס עלה ב-0.5% ל-49,799 נקודות והנאסד\"ק ב-0.5% ל-25,017. ה-S&P עדיין נמוך בכ-6% מהשיא.\nתשואת האג\"ח האמריקאית ל-10 שנים עלתה מעל 5% לראשונה מזה שבועיים.\nהמשקיעים ממתינים לנתוני התמ\"ג לרבעון השלישי ולמדד ה-PCE, שיפורסמו ביום רביעי. הבורסות ייסגרו מוקדם ביום חמישי ולא יפעלו בחג המולד.\nהמתקפות על מתקני אנרגיה בסעודיה ועל ספינות במפרץ מחזיקות את מחיר הברנט קרוב ל-90 דולר.",
+      "source": "Plus500",
+      "url": "https://us.plus500.com/en/newsandmarketinsights/oil-prices-wall-street-christmas-rally-2026",
+      "image": "https://images.ctfassets.net/rbl6nw8n2c6i/5mMHBMloaAnN0CWBeo4GPa/643d174fa2bf5d124c824ad5eb77dbeb/wall-street-sign-lower-manhattan-new-york-usa__2_.jpg",
+      "images": [
+        "https://images.ctfassets.net/rbl6nw8n2c6i/5mMHBMloaAnN0CWBeo4GPa/643d174fa2bf5d124c824ad5eb77dbeb/wall-street-sign-lower-manhattan-new-york-usa__2_.jpg"
+      ],
+      "published": "2026-12-22T07:00:00+00:00",
+      "batch": 1797940923768,
+      "tags": [
+        "וול סטריט",
+        "אג\"ח",
+        "נפט"
+      ],
+      "others": [
+        {
+          "source": "The Standard",
+          "url": "https://www.thestandard.com.hk/finance/article/351995/Wall-St-posts-fourth-day-of-gains-as-Alphabet-Meta-climb",
+          "line": "אלפבית ומטא הובילו את העליות"
+        }
+      ]
+    },
+    {
+      "id": "n3a49414b2f",
+      "region": "world",
+      "cat": "flash",
+      "dramatic": false,
+      "top": null,
+      "title": "בריטניה: ברנהאם הרגיע את הארמון אחרי ביקורת על המלך צ'ארלס",
+      "summary": "ראש ממשלת בריטניה אנדי ברנהאם אמר שהבטיח לארמון בקינגהאם שהביקורת על המלך אינה משקפת את עמדת הממשלה.",
+      "detail": "הביקורת, מפי גורמים אנונימיים, באה אחרי שהמלך התערב בתוכניות לבטל את בית הלורדים.\nברנהאם ביקש להרגיע את המתיחות בין הממשלה לארמון סביב הרפורמה החוקתית.",
+      "source": "The Standard",
+      "url": "https://www.thestandard.com.hk/world/article/352012/UKs-Burnham-says-he-reassured-palace-over-briefings-on-King-Charles-in-House-of-Lords-row",
+      "image": "https://image.hkstandard.com.hk/f/1024p0/0x0/100/none/54029470dcc3cbef121497710a0e1e74/2026-12/2026-12-04T141545Z_2047810320_RC221PAN7ZVM_RTRMADP_3_AI-BRITAIN-KING.JPG",
+      "images": [
+        "https://image.hkstandard.com.hk/f/1024p0/0x0/100/none/54029470dcc3cbef121497710a0e1e74/2026-12/2026-12-04T141545Z_2047810320_RC221PAN7ZVM_RTRMADP_3_AI-BRITAIN-KING.JPG"
+      ],
+      "published": "2026-12-21T20:00:00+00:00",
+      "batch": 1797940923768,
+      "tags": [
+        "בריטניה",
+        "המלך צ'ארלס",
+        "בית הלורדים"
+      ],
+      "others": []
+    },
+    {
+      "id": "n2d58f13e34",
+      "region": "world",
+      "cat": "tech",
+      "dramatic": false,
+      "top": null,
+      "title": "הדפסת רקמת כלי דם בחלל, לטיפול במחלת הזדקנות מוקדמת",
+      "summary": "חברת SpaceMD הדפיסה בתלת-ממד רקמת כלי דם בתחנת החלל, מתאים של חולי פרוגריה, מחלה נדירה של הזדקנות מוקדמת.",
+      "detail": "ההדפסה נעשתה במתקן BFF בתחנת החלל הבינלאומית, והדגימות חזרו לכדור הארץ בנובמבר.\nהעבודה נעשתה עם חוקרים מ-Mass General Brigham במימון ה-NIH. בחוסר כבידה אפשר להדפיס רקמות רכות בלי שיקרסו.\nאותו מתקן כבר הדפיס בעבר את המניסקוס האנושי הראשון ורקמת לב בחלל. החברה היא חברת בת של Redwire.",
+      "source": "Redwire",
+      "url": "https://rdw.com/newsroom/spacemd-achieves-vascular-tissue-bioprint-in-space-to-advance-new-treatments-for-premature-aging/",
+      "image": "https://rdw.com/wp-content/uploads/2026/12/cropped-Screenshot-2026-12-18-at-2.24.24-PM.png",
+      "images": [
+        "https://rdw.com/wp-content/uploads/2026/12/cropped-Screenshot-2026-12-18-at-2.24.24-PM.png"
+      ],
+      "published": "2026-12-21T12:00:44+00:00",
+      "batch": 1797940923768,
+      "tags": [
+        "חלל",
+        "הדפסה ביולוגית",
+        "רפואה"
+      ],
+      "others": []
+    },
+    {
+      "id": "na8ff5d08ab",
+      "region": "world",
+      "cat": "tech",
+      "dramatic": false,
+      "top": null,
+      "title": "אנתרופיק עיכבה מודל חדש ב-14 יום לטובת מחקר בטיחות",
+      "summary": "אנתרופיק פרסמה תוצאות ראשונות של ניסוי: מודל חדש נשמר 14 יום לשימוש בטיחותי בלבד. חלק מחקר היכולות ירד מ-12% ל-0.3%.",
+      "detail": "לפי הניסוי, אחרי אימון מודל חזיתי חדש העובדים רשאים להשתמש בו לעבודת בטיחות אבל לא למחקר יכולות.\nבמודל הקודם הוקדשו 12% מהשימוש למחקר יכולות, ובתקופת ההמתנה הנתון ירד ל-0.3%.\nהחברה מגדירה את הניסוי כהוכחת היתכנות קטנה. במקביל פרסמה שהוצאת החוקרים שלה על סוכני AI גדלה פי 100 השנה.",
+      "source": "explainx",
+      "url": "https://explainx.ai/blog/anthropic-14-day-waiting-period-model-8-pilot",
+      "image": "https://explainx.ai/_next/image?url=%2Fimages%2Fblog-library%2Fdelay-hourglass-calendar.webp&w=3840&q=75",
+      "images": [
+        "https://explainx.ai/_next/image?url=%2Fimages%2Fblog-library%2Fdelay-hourglass-calendar.webp&w=3840&q=75"
+      ],
+      "published": "2026-12-21T18:00:00+00:00",
+      "batch": 1797940923768,
+      "tags": [
+        "AI",
+        "בטיחות",
+        "אנתרופיק"
+      ],
+      "others": [
+        {
+          "source": "explainx",
+          "url": "https://explainx.ai/blog/anthropic-ai-changing-ai-research-agent-spend-automation-level",
+          "line": "הוצאת החוקרים על סוכני AI גדלה פי 100"
+        }
+      ]
+    },
+    {
+      "id": "n164997b231",
+      "region": "world",
+      "cat": "tech",
+      "dramatic": false,
+      "top": null,
+      "title": "איגוד הקריפטוגרפים: אסור להגביל מחקר הצפנה בגלל AI",
+      "summary": "הנהלת IACR פרסמה שבע עמדות: מחקר קריפטוגרפי עצמאי צריך להישאר חופשי מסיווג ממשלתי ומהגבלות גורפות.",
+      "detail": "האיגוד מסכים לגילוי מתואם, מצומצם ומוגבל בזמן, של פרצות ספציפיות.\nהוא דורש מספקי AI שאמצעי ההגנה שלהם יהיו שקופים ושאפשר יהיה לערער עליהם.\nהעמדה מגיעה על רקע החשש שמודלי AI חזקים יקלו על פריצת הצפנות, והניסיונות של ממשלות להגביל מחקר בתחום.",
+      "source": "explainx",
+      "url": "https://explainx.ai/blog/iacr-board-statement-ai-open-cryptographic-research-seven-positions",
+      "image": "",
+      "images": [],
+      "published": "2026-12-21T18:00:00+00:00",
+      "batch": 1797940923768,
+      "tags": [
+        "הצפנה",
+        "AI",
+        "מחקר"
+      ],
+      "others": []
+    },
+    {
+      "id": "n8dbdd88cf2",
+      "region": "world",
+      "cat": "jew",
+      "dramatic": false,
+      "top": null,
+      "title": "אוסטרליה: סנטור מהירוקים מגן על פוסט על מימון אבטחת הקהילה היהודית",
+      "summary": "הסנטור דייוויד שובריג מגן על פוסט שבו תקף מענק של 124 מיליון דולר לאבטחת הקהילה היהודית. הוועדה המלכותית קבעה שהטענה \"זדונית ושגויה\".",
+      "detail": "בדו\"ח הסופי של הוועדה המלכותית, בראשות וירג'יניה בל, 74 המלצות. בל קבעה שתנאי המענק מגדירים במדויק את ההוצאות המותרות ואת חובת הדיווח.\nשובריג טוען שהוועדה לא פנתה אליו ושהמענק ניתן לארגון יהודי אחד בלי מכרז.\nהדו\"ח מצא גם שמשטרת ניו סאות' ויילס לא קיבלה משאבים מספיקים לאירוע \"חנוכה על החוף\" בשנה שעברה.",
+      "source": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-22/shoebridge-defends-social-media-post-jewish-security-funding/107527478",
+      "image": "https://live-production.wcms.abc-cdn.net.au/6f1f479f9022f5d4852403c26d99152f?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=132&width=862&height=485&imformat=generic",
+      "images": [
+        "https://live-production.wcms.abc-cdn.net.au/6f1f479f9022f5d4852403c26d99152f?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=132&width=862&height=485&imformat=generic"
+      ],
+      "published": "2026-12-22T03:13:16+00:00",
+      "batch": 1797940923768,
+      "tags": [
+        "אוסטרליה",
+        "אבטחה",
+        "אנטישמיות"
+      ],
+      "others": []
+    },
+    {
+      "id": "n53c58ffe7e",
+      "region": "world",
+      "cat": "jew",
+      "dramatic": false,
+      "top": null,
+      "title": "גרמניה: חנות \"שלום על ישראל\" הותקפה; בצרפת סוכלה מזימה לירות ביהודים",
+      "summary": "חלון של חנות ישראלית ליד שטוטגרט נופץ וחפץ בוער הושלך פנימה. בצרפת נעצרו שני נערים שדנו בירי על בתי כנסת.",
+      "detail": "החנות בקורנטל-מינכינגן מופעלת בידי נוצרים תומכי ישראל. החשוד הואשם בניסיון רצח והצתה בנסיבות מחמירות, ולא פרצה שריפה.\nבצרפת, שני נערים בני 17 ו-18 דנו לכאורה בירי על יהודים ומוסלמים בבתי כנסת ובמסגדים. ה-FBI התריע לשירות הביון הצרפתי אחרי שיחות בדיסקורד.\nהשניים במעצר מאז נובמבר ומכחישים.",
+      "source": "JNS",
+      "url": "https://www.jns.org/news/world/france-foils-plot-to-shoot-jews-german-israel-shop-attacked",
+      "image": "https://static.jns.org/dims4/default/bc037a9/2147483647/strip/true/crop/5355x3012+0+251/resize/1440x810!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-jns-prod.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2F56%2Fe90a91854e4e906f1ed9bcbffcb7%2Fgettyimages-2259195669.jpg",
+      "images": [
+        "https://static.jns.org/dims4/default/bc037a9/2147483647/strip/true/crop/5355x3012+0+251/resize/1440x810!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-jns-prod.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2F56%2Fe90a91854e4e906f1ed9bcbffcb7%2Fgettyimages-2259195669.jpg"
+      ],
+      "published": "2026-12-21T14:29:52+00:00",
+      "batch": 1797940923768,
+      "tags": [
+        "גרמניה",
+        "צרפת",
+        "אנטישמיות"
+      ],
+      "others": []
+    },
+    {
+      "id": "n6e0f21ab0d",
+      "region": "world",
+      "cat": "jew",
+      "dramatic": false,
+      "top": null,
+      "title": "ניו יורק: דרישה לפטר איש חינוך שעודד ונדליסטים אנטישמיים",
+      "summary": "מנהיגים יהודיים ונבחרי ציבור דורשים לפטר את דיומנס אוביידו, שכתב \"תנו לי לקנות להם משקה\" על חשודים שריססו צלבי קרס בקווינס.",
+      "detail": "אוביידו הוא דיקן בבית ספר ציבורי בהארלם ומנהל את תוכנית \"כבוד לכולם\" נגד בריונות של משרד החינוך העירוני.\nהוונדליסטים ריססו צלבי קרס על בית של ניצול שואה קשיש, על בית כנסת ועל מוסדות יהודיים נוספים בקווינס.\nחבר הקונגרס ריצ'י טורס קרא לפטרו. משרד החינוך של העיר מסר שהעניין נבדק.",
+      "source": "JNS",
+      "url": "https://www.jns.org/news/u-s-news/jewish-leader-elected-officials-call-for-nyc-education-department-staffer-who-cheered-antisemitic-vandals-to-be-fired",
+      "image": "",
+      "images": [],
+      "published": "2026-12-21T22:29:07+00:00",
+      "batch": 1797940923768,
+      "tags": [
+        "ניו יורק",
+        "אנטישמיות",
+        "חינוך"
+      ],
+      "others": []
+    },
     {
       "region": "il",
       "cat": "econ",
@@ -847,7 +1387,7 @@
       ],
       "id": "n3b52440cb1",
       "batch": 1797897493449,
-      "top": null
+      "top": 4
     },
     {
       "region": "world",
@@ -3669,7 +4209,7 @@
       "region": "il",
       "cat": "sec",
       "dramatic": false,
-      "top": 2,
+      "top": 1,
       "title": "איזנקוט המריא לטראמפ: \"נדון בפעולה אמריקאית-ישראלית משותפת\"",
       "summary": "ראש הממשלה גדי איזנקוט המריא הלילה במטוס \"כנף ציון\" לפגישה הראשונה שלו עם הנשיא טראמפ במאר-א-לאגו. הפגישה נקבעה לחצות בין שלישי לרביעי שעון ישראל.",
       "detail": "לפני ההמראה אמר איזנקוט כי ידון עם טראמפ ב\"פעולה אמריקאית-ישראלית משותפת\", בביטחון הלאומי וביחסים האזוריים, וכינה את הנשיא \"הידיד הגדול ביותר של ישראל\". לפני שעלה למטוס שוחח עם שר הביטחון אביגדור ליברמן, שממלא את מקומו בזמן שהותו בחו\"ל.\nהפגישה בפלורידה סגורה לתקשורת ואיזנקוט מתכנן לחזור באותו יום. על השולחן: איראן, לבנון, סוריה והאצת תוכנית 20 הנקודות של טראמפ לעזה, כשבישראל שוקלים פעולה צבאית אם חמאס לא יפורק מנשקו בדרך מדינית.\nימים לפני הפגישה הודיע הממשל על עסקת נשק לישראל בהיקף של כ-7 מיליארד דולר, שכוללת פצצות חודרות בונקרים ומיירטים.",
@@ -3700,7 +4240,7 @@
       "region": "il",
       "cat": "sec",
       "dramatic": false,
-      "top": 3,
+      "top": null,
       "title": "איזנקוט: \"על הדריכות לתקיפה באיראן למדתי רק בדיעבד\"",
       "summary": "ראש הממשלה איזנקוט אמר שנתניהו לא עדכן אותו בהוראה להיערך לתקיפה באיראן. ליברמן כינה את ההוראה \"פקודה בלתי חוקית שמשמעותה הרג של אלפי אזרחים\".",
       "detail": "לשכת נתניהו טוענת שב-11 בדצמבר תדרך הרמטכ\"ל את ליברמן על פקודה כתובה של נתניהו ושל שר הביטחון הקודם ישראל כ\"ץ להיערך לתקיפה באיראן בתוך ימים, עם ארה\"ב או בלעדיה, וכי ליברמן ביטל אותה במסמך כתוב. הלשכה דרשה מוועדת המשנה למודיעין לקבל את שני המסמכים.\nמשרד הביטחון השיב שההוראה ניתנה בניגוד לעמדת צה\"ל, שהעניין ייבדק בידי הגורמים המוסמכים ושנתניהו יידרש לתת עליו את הדין. נתניהו אמר בישיבת סיעת הליכוד שוויתור על יעד החלפת המשטר באיראן הוא \"טעות היסטורית\".\nהעימות פורץ ממש לפני הפגישה של איזנקוט עם טראמפ, שבה איראן היא הנושא המרכזי.",
@@ -3915,7 +4455,7 @@
       "region": "world",
       "cat": "sec",
       "dramatic": true,
-      "top": 1,
+      "top": 3,
       "title": "משמרות המהפכה: תקפנו בטילים סוללת פטריוט אמריקנית בכווית",
       "summary": "משמרות המהפכה הודיעו שתקפו בטילי קרקע-קרקע אתר פטריוט אמריקני בבסיס עלי אל-סאלם בכווית. צבא כווית אמר שמערכות ההגנה פעלו נגד איומי טילים וכטב\"מים, ואזעקות נשמעו ברחבי המדינה.",
       "detail": "איראן הציגה את התקיפה כתגובה להפרת המרחב האווירי שלה ול\"חדירה כושלת\" של ארה\"ב באזור ג'אסק שבדרום המדינה, ואמרה שתגיב על כל פגיעה בריבונותה.\nכווית לא ציינה את מקור האיום ולא מסרה פרטים על נזק או נפגעים. הפגיעה בסוללה לא אומתה באופן עצמאי.\nזו הפעם השנייה החודש שמשמרות המהפכה תוקפים את אותו בסיס, שממנו לטענתם מופעלים כטב\"מים אמריקניים. התקיפה באה אחרי תקיפה אמריקנית ברכב בעיראק שבה נהרגו לוחמי מיליציה פרו-איראנית, ובצל המלחמה שפתחו ארה\"ב וישראל נגד איראן בפברואר.",
@@ -3951,7 +4491,7 @@
       "region": "world",
       "cat": "econ",
       "dramatic": false,
-      "top": 4,
+      "top": null,
       "title": "אסיה ננעלה בירידות אחרי הגבלות השבבים; SK הייניקס צנחה 4.5%",
       "summary": "מניות השבבים באסיה ירדו אחרי שהקונגרס האמריקני קידם הגבלות על ייצוא שבבי AI לסין. מדד קוספי הקוריאני ירד ב-1.7%.",
       "detail": "SK הייניקס ירדה ב-4.5% וסמסונג ב-3.3%. ניקיי היפני ירד ב-0.2% והטאייקס הטאיוואני ב-1.1%, בעוד האנג סנג עלה ב-0.2%.\nבוול סטריט רשם S&P 500 עלייה רביעית ברציפות, אך מניית אנתרופיק ירדה ב-4.2% ביום הראשון שלה במדד נאסד\"ק 100. תשואת האג\"ח ל-10 שנים עלתה ל-5.01%, וחבית ברנט ירדה ל-90.2 דולר.\nלדברי האנליסט סטיבן אינס, הגישה המחמירה של וושינגטון כלפי שאיפות ה-AI של סין מוסיפה שכבה נוספת של אי-ודאות מסחרית.",
@@ -3976,7 +4516,7 @@
       "region": "world",
       "cat": "sec",
       "dramatic": false,
-      "top": 5,
+      "top": null,
       "title": "לראשונה מזה 65 שנה: הסנאט לא קידם את תקציב הביטחון, כולל סעיפי ישראל",
       "summary": "הסנאט הצביע 56 מול 42 בעד קידום חוק תקציב הביטחון לשנת 2027, ארבעה קולות פחות מהנדרש. הסעיפים על כיפת ברזל, נגד רחפנים ואיתור מנהרות נדחים לקונגרס הבא.",
       "detail": "הקונגרס העביר את חוק תקציב הביטחון (NDAA) בכל אחת מ-65 השנים האחרונות, ולכן הכישלון חסר תקדים. גם בבית הנבחרים הגרסה לא קודמה.\nחלק מסעיפי ישראל הוסרו עוד לפני ההצבעה. הקונגרס החדש, ברוב דמוקרטי, ייכנס לתפקידו בינואר.\nטראמפ כתב ברשת שלו שהכישלון הוא \"ניצחון\" לאיראן.",
