@@ -1,6 +1,6 @@
 {
- "updated": 1797897493449,
- "next": 1797918420000,
+ "updated": 1797919144255,
+ "next": 1797940020000,
  "dramaCheck": 1797913242214,
  "items": [
   {
@@ -353,7 +353,7 @@
    ],
    "id": "nfa1dc01bc1",
    "batch": 1797897493449,
-   "top": 5
+   "top": null
   },
   {
    "region": "il",
@@ -514,7 +514,7 @@
    ],
    "id": "n2c6ddbffc6",
    "batch": 1797897493449,
-   "top": 1
+   "top": null
   },
   {
    "region": "il",
@@ -570,7 +570,7 @@
    ],
    "id": "nd810eb7943",
    "batch": 1797897493449,
-   "top": 2
+   "top": null
   },
   {
    "region": "il",
@@ -1301,7 +1301,7 @@
    "others": [],
    "id": "nfefce17f09",
    "batch": 1797897493449,
-   "top": 4
+   "top": null
   },
   {
    "region": "world",
@@ -1382,7 +1382,7 @@
    ],
    "id": "n2eaf73c892",
    "batch": 1797897493449,
-   "top": 3
+   "top": null
   },
   {
    "region": "world",
@@ -3661,6 +3661,522 @@
     "אוזון",
     "אקלים",
     "אנטארקטיקה"
+   ],
+   "others": []
+  },
+  {
+   "id": "n53e3e26ba7",
+   "region": "il",
+   "cat": "sec",
+   "dramatic": false,
+   "top": 2,
+   "title": "איזנקוט המריא לטראמפ: \"נדון בפעולה אמריקאית-ישראלית משותפת\"",
+   "summary": "ראש הממשלה גדי איזנקוט המריא הלילה במטוס \"כנף ציון\" לפגישה הראשונה שלו עם הנשיא טראמפ במאר-א-לאגו. הפגישה נקבעה לחצות בין שלישי לרביעי שעון ישראל.",
+   "detail": "לפני ההמראה אמר איזנקוט כי ידון עם טראמפ ב\"פעולה אמריקאית-ישראלית משותפת\", בביטחון הלאומי וביחסים האזוריים, וכינה את הנשיא \"הידיד הגדול ביותר של ישראל\". לפני שעלה למטוס שוחח עם שר הביטחון אביגדור ליברמן, שממלא את מקומו בזמן שהותו בחו\"ל.\nהפגישה בפלורידה סגורה לתקשורת ואיזנקוט מתכנן לחזור באותו יום. על השולחן: איראן, לבנון, סוריה והאצת תוכנית 20 הנקודות של טראמפ לעזה, כשבישראל שוקלים פעולה צבאית אם חמאס לא יפורק מנשקו בדרך מדינית.\nימים לפני הפגישה הודיע הממשל על עסקת נשק לישראל בהיקף של כ-7 מיליארד דולר, שכוללת פצצות חודרות בונקרים ומיירטים.",
+   "source": "זמן ישראל",
+   "url": "https://www.zman.co.il/752311/",
+   "image": "https://static.zman.co.il/www/uploads/2026/12/IMG_6510-1200x630.jpg",
+   "images": [
+    "https://static.zman.co.il/www/uploads/2026/12/IMG_6510-1200x630.jpg"
+   ],
+   "published": "2026-12-22T06:48:00+02:00",
+   "batch": 1797919144255,
+   "tags": [
+    "איזנקוט",
+    "טראמפ",
+    "ארה\"ב",
+    "איראן"
+   ],
+   "others": [
+    {
+     "source": "כיכר השבת",
+     "url": "https://www.kikar.co.il/political-news/trump-eisenkot-first-meeting-mar-a-lago",
+     "line": "כל הנושאים שעל השולחן ועסקת הנשק בשווי 7 מיליארד דולר"
+    }
+   ]
+  },
+  {
+   "id": "nb75133b30e",
+   "region": "il",
+   "cat": "sec",
+   "dramatic": false,
+   "top": 3,
+   "title": "איזנקוט: \"על הדריכות לתקיפה באיראן למדתי רק בדיעבד\"",
+   "summary": "ראש הממשלה איזנקוט אמר שנתניהו לא עדכן אותו בהוראה להיערך לתקיפה באיראן. ליברמן כינה את ההוראה \"פקודה בלתי חוקית שמשמעותה הרג של אלפי אזרחים\".",
+   "detail": "לשכת נתניהו טוענת שב-11 בדצמבר תדרך הרמטכ\"ל את ליברמן על פקודה כתובה של נתניהו ושל שר הביטחון הקודם ישראל כ\"ץ להיערך לתקיפה באיראן בתוך ימים, עם ארה\"ב או בלעדיה, וכי ליברמן ביטל אותה במסמך כתוב. הלשכה דרשה מוועדת המשנה למודיעין לקבל את שני המסמכים.\nמשרד הביטחון השיב שההוראה ניתנה בניגוד לעמדת צה\"ל, שהעניין ייבדק בידי הגורמים המוסמכים ושנתניהו יידרש לתת עליו את הדין. נתניהו אמר בישיבת סיעת הליכוד שוויתור על יעד החלפת המשטר באיראן הוא \"טעות היסטורית\".\nהעימות פורץ ממש לפני הפגישה של איזנקוט עם טראמפ, שבה איראן היא הנושא המרכזי.",
+   "source": "i24NEWS",
+   "url": "https://www.i24news.tv/he/news/news/politics/netanyahu-liberman-iran-strike-order",
+   "image": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/20/d9d24760-fc61-11f1-ad99-b3f49a0be909__h3351_w5026.jpg",
+   "images": [
+    "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/20/d9d24760-fc61-11f1-ad99-b3f49a0be909__h3351_w5026.jpg"
+   ],
+   "published": "2026-12-21T21:33:00+02:00",
+   "batch": 1797919144255,
+   "tags": [
+    "איראן",
+    "נתניהו",
+    "ליברמן",
+    "איזנקוט"
+   ],
+   "others": []
+  },
+  {
+   "id": "na4fa04d857",
+   "region": "il",
+   "cat": "sec",
+   "dramatic": false,
+   "top": null,
+   "title": "אזעקות בגליל המערבי: מיירט שוגר לעבר מטרת שווא",
+   "summary": "אזעקות על חשד לחדירת כטב\"ם הופעלו לפנות בוקר בחניתה ובערב אל-עראמשה. צה\"ל הבהיר שמיירט שוגר לעבר מטרת שווא ושאין אירוע ביטחוני.",
+   "detail": "האזעקות הופעלו בסביבות 05:47 ביישובים הסמוכים לגבול לבנון. בצה\"ל אמרו תחילה שהפרטים בבדיקה, ובהמשך עדכנו כי מדובר במיירט ששוגר לעבר מטרת שווא.\nלפי צה\"ל, ההתרעות הופעלו בהתאם למדיניות ואין חשש ביטחוני. האירוע נמצא בתחקיר.",
+   "source": "i24NEWS",
+   "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-22",
+   "image": "",
+   "images": [],
+   "published": "2026-12-22T06:18:00+02:00",
+   "batch": 1797919144255,
+   "tags": [
+    "צפון",
+    "אזעקות",
+    "צה\"ל"
+   ],
+   "others": []
+  },
+  {
+   "id": "n8e7defea44",
+   "region": "il",
+   "cat": "sec",
+   "dramatic": false,
+   "top": null,
+   "title": "גולן נגד \"אינתיפאדת נתניהו\"; האבטחה עליו תוגבר",
+   "summary": "השר לביטחון הפנים יאיר גולן גינה את האלימות בהפגנות הימין מאז השבעת ממשלת איזנקוט. במשרדו הודיעו שהאבטחה עליו תורחב בעקבות עלייה באיומי התנקשות.",
+   "detail": "גולן השתמש בביטוי \"אינתיפאדת נתניהו\" לתיאור האלימות בהפגנות שהתרחשו מאז השבעת הממשלה לפני 11 ימים. מחוץ לביתו נמצא כדור רובה אחרי הפגנה במוצאי שבת.\nלפי המשטרה, בהפגנות בתל אביב בשבת נעצרו 45 בני אדם ו-43 שוטרים נפצעו. הנשיא הרצוג אמר: \"אלימות - בשום אופן לא\".\nבליכוד האשימו את גולן בהוראה להפעיל אלימות חסרת מעצורים נגד מפגינים, ונתניהו קרא להימנע מאלימות בהפגנות.",
+   "source": "JTA",
+   "url": "https://www.jta.org/2026/12/21/israel/israeli-security-minister-condemns-netanyahu-intifada-after-violence-at-protests",
+   "image": "https://www.jta.org/wp-content/uploads/2026/12/Sunday-riots-261221.jpeg",
+   "images": [
+    "https://www.jta.org/wp-content/uploads/2026/12/Sunday-riots-261221.jpeg"
+   ],
+   "published": "2026-12-21T18:55:00+00:00",
+   "batch": 1797919144255,
+   "tags": [
+    "הפגנות",
+    "יאיר גולן",
+    "אלימות"
+   ],
+   "others": []
+  },
+  {
+   "id": "n819ecc54bb",
+   "region": "il",
+   "cat": "flash",
+   "dramatic": false,
+   "top": null,
+   "title": "אחרי התקיפות בהפגנות: נבחן כוח משטרתי לאבטחת עיתונאים",
+   "summary": "המשרד לביטחון הפנים בוחן הקצאת כוח משטרתי ייעודי לאבטחת צוותי תקשורת בהפגנות. זאת אחרי שבוע של תקיפות נגד צוותים של i24NEWS, כאן ו-ynet.",
+   "detail": "חלק מהכתבים כבר מסקרים הפגנות עם מאבטחים, ובהם כתבים של חדשות 12 וחדשות 13. בקרוב צפויה פגישה עם שר התקשורת ועם ארגון העיתונאים כדי לקבוע אילו צעדים מחייבים חקיקה ואילו אפשר לקבוע כמדיניות.\nב-19 בדצמבר, בהפגנה באיילון, רוססו כתב וצלם של i24NEWS בתרסיס שהשליכו מפגינים ופונו לאיכילוב. באירוע נפרד נפצע קל ראש דסק הפלילים של הערוץ מרימון הלם שזרקו שוטרים.",
+   "source": "i24NEWS",
+   "url": "https://www.i24news.tv/he/news/news/local/police-unit-protect-journalists-protests",
+   "image": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/21/7b6fa980-fd81-11f1-9c69-855230299571__h3489_w5233.jpg",
+   "images": [
+    "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/21/7b6fa980-fd81-11f1-9c69-855230299571__h3489_w5233.jpg",
+    "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=contain,width=900/2026/12/21/afb10ae0-fd81-11f1-ad99-b3f49a0be909__h4000_w6000.jpg"
+   ],
+   "published": "2026-12-21T22:48:00+02:00",
+   "batch": 1797919144255,
+   "tags": [
+    "עיתונאים",
+    "הפגנות",
+    "משטרה"
+   ],
+   "others": []
+  },
+  {
+   "id": "n3e44bd8d27",
+   "region": "il",
+   "cat": "flash",
+   "dramatic": false,
+   "top": null,
+   "title": "עשרות שוטרים מערערים על עיטורי 7 באוקטובר",
+   "summary": "שוטרים שלחמו ב-7 באוקטובר ולא נכללו ברשימת מקבלי העיטורים הגישו ערעורים. כעס עורר גם ההחלטה להעניק לרן גואילי ז\"ל עיטור עוז ולא עיטור גבורה.",
+   "detail": "הערעורים הוגשו פחות משבוע אחרי שהחלו להודיע למשפחות ולשוטרים על החלטות המפכ\"ל. המפכ\"ל דני לוי הורה לסיים את בדיקת הערעורים ולהגיש לו מסקנות כבר מחר.\nההחלטות התקבלו אחרי חודשים של בדיקה בראשות ניצב מעוז שבו וניצב בדימוס משה (צ'יקו) אדרי, לפי אמות מידה אחידות. במשטרה אמרו שסוג העיטור אינו מפחית מהגבורה ושהבקשות ייבחנו מחדש.",
+   "source": "i24NEWS",
+   "url": "https://www.i24news.tv/he/news/news/local/dozens-of-police-officers-appeal-october-7-honors",
+   "image": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/10/07/d4662d20-c569-11f1-901a-256777426a1f__h1125_w2000.jpg",
+   "images": [
+    "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/10/07/d4662d20-c569-11f1-901a-256777426a1f__h1125_w2000.jpg"
+   ],
+   "published": "2026-12-21T22:22:00+02:00",
+   "batch": 1797919144255,
+   "tags": [
+    "7 באוקטובר",
+    "משטרה",
+    "עיטורים"
+   ],
+   "others": []
+  },
+  {
+   "id": "n92db602f6f",
+   "region": "il",
+   "cat": "flash",
+   "dramatic": false,
+   "top": null,
+   "title": "יום קטלני באתרי העבודה: שני הרוגים, פועל נמחץ בבני ברק",
+   "summary": "מפעיל מלגזה כבן 57 נמחץ בין מלגזה לקיר במפעל בבני ברק ונפצע קשה. באותו יום נהרגו שני פועלים בתאונות עבודה בכפר מרדכי ובצפון.",
+   "detail": "התאונה בבני ברק אירעה במפעל ברחוב בר יוחאי, כשהמלגזה הידרדרה לעבר המפעיל. צוותי איחוד הצלה ומד\"א העניקו לו טיפול ופינו אותו בהכרה לשיבא.\nבאותו יום נהרג גבר כבן 70 בפיצוץ מכל בזמן ריתוך בכפר מרדכי, ופועל כבן 30 נהרג מפגיעת קורת בטון באתר בנייה ליד בועיינה. צעיר כבן 27 נפל מפיגום בעפולה ונפצע קשה.",
+   "source": "כיכר השבת",
+   "url": "https://www.kikar.co.il/haredim/bnei-brak-forklift-worker-crushed-accidents",
+   "image": "https://i.kikar.co.il/2026/12/15/185ad840-f88d-11f1-af53-e5754abe472d__h1600_w739.jpeg?width=1200&quality=80&format=jpeg&aspect_ratio=1200%3A630",
+   "images": [
+    "https://i.kikar.co.il/2026/12/15/185ad840-f88d-11f1-af53-e5754abe472d__h1600_w739.jpeg?width=1200&quality=80&format=jpeg&aspect_ratio=1200%3A630"
+   ],
+   "published": "2026-12-21T16:38:00+02:00",
+   "batch": 1797919144255,
+   "tags": [
+    "תאונות עבודה",
+    "בני ברק"
+   ],
+   "others": []
+  },
+  {
+   "id": "n0fb07d3daa",
+   "region": "il",
+   "cat": "econ",
+   "dramatic": false,
+   "top": null,
+   "title": "נחשף לוח הזמנים: תקציב 2027 יגיע לממשלה ב-28 בינואר",
+   "summary": "לפי מסמכים פנימיים של האוצר, \"ליל התקציב\" ייערך ב-28 בינואר 2027. אם התקציב לא יאושר בכנסת עד 8 במאי, הכנסת תתפזר.",
+   "detail": "ליל התקציב יסתיים באישור התקציב בממשלה, בדרך כלל יחד עם חוק ההסדרים. לאחר מכן יהיו לאוצר 35 ימים לנסח את התקציב המפורט, והוא יוגש לכנסת ב-4 במרץ 2027.\nהמועד האחרון לאישור בקריאה שנייה ושלישית הוא 8 במאי 2027. לוח הזמנים תואם את המועדים שפרסמה היועמ\"שית לכנסת, עו\"ד שגית אפיק, מוקדם יותר השבוע.",
+   "source": "i24NEWS",
+   "url": "https://www.i24news.tv/he/news/economic/budget-2027-government-january-28-schedule",
+   "image": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/20/8ff4f3c0-fc59-11f1-9c69-855230299571__h1706_w2560.jpeg",
+   "images": [
+    "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/20/8ff4f3c0-fc59-11f1-9c69-855230299571__h1706_w2560.jpeg"
+   ],
+   "published": "2026-12-21T22:11:00+02:00",
+   "batch": 1797919144255,
+   "tags": [
+    "תקציב 2027",
+    "האוצר",
+    "כנסת"
+   ],
+   "others": []
+  },
+  {
+   "id": "naf8c3f3c12",
+   "region": "il",
+   "cat": "econ",
+   "dramatic": false,
+   "top": null,
+   "title": "הבורסה בת\"א ננעלה בירידות; הביטחוניות זינקו בהובלת אלביט",
+   "summary": "מדד ת\"א-35 ירד בכ-0.7% ות\"א-90 בכ-1.7%, ומדד הבנייה איבד כמעט 3%. מדד הביטחוניות עלה בכ-2% בהובלת אלביט אחרי עסקה גדולה באירופה.",
+   "detail": "מדדי הנדל\"ן והביטוח ירדו, ומניות השבבים נחלשו בעקבות וול סטריט. מחזור המסחר עמד על כ-3.53 מיליארד שקל.\nמדד הביטחוניות עלה השבוע בכמעט 9%, בעיקר בזכות עסקת אלביט עם גרמניה בשווי כ-5 מיליארד דולר. הדולר נסחר סביב 3.32 שקל.",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001568257",
+   "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1645696023/direct/IMG_20200309_140614_pscfjw.jpg",
+   "images": [
+    "https://res.cloudinary.com/globes/image/upload/t_800X392/v1645696023/direct/IMG_20200309_140614_pscfjw.jpg"
+   ],
+   "published": "2026-12-21T17:45:00+02:00",
+   "batch": 1797919144255,
+   "tags": [
+    "בורסה",
+    "אלביט",
+    "ביטחוניות"
+   ],
+   "others": []
+  },
+  {
+   "id": "nafa244ae91",
+   "region": "il",
+   "cat": "jew",
+   "dramatic": false,
+   "top": null,
+   "title": "הממשלה אישרה ועדה להסדרת הגיוס בראשות האלוף במיל' שקדי",
+   "summary": "הממשלה אישרה את הצעת איזנקוט וליברמן להקים ועדה ציבורית שתמליץ בתוך כחודשיים על הסדר חקיקה חדש לשירות. יו\"ר יהדות התורה יעקב אשר כינה אותה \"החוליה הראשונה\".",
+   "detail": "שר הביטחון ימנה את הוועדה בתוך שבעה ימים. היא תבחן מסלולי שירות, תגדיר אמות מידה ללומדי תורה ותקבע מנגנוני אכיפה, פיקוח ויעדים.\nבתוך 21 ימים יציגו היועמ\"ש, המפכ\"ל והפצ\"ר מתווה אכיפה וסדרי עדיפויות. ליברמן אמר שהמהלך יבוא יחד עם חוק שירות אזרחי, חוק מילואים חדש והארכת השירות הסדיר ל-36 חודשים.\nאיזנקוט כינה את ההחלטה \"מפת דרכים\" לפתרון יסודי, ובציבור החרדי עוקבים בדריכות אחרי מה שיקבע לגבי תלמידי הישיבות.",
+   "source": "בחדרי חרדים",
+   "url": "https://www.bhol.co.il/news/1748000",
+   "image": "https://storage.bhol.co.il/media/Storage/2a801b74-faa4-4fc8-aa89-90abe05560d0_tumb_1200X627.jpg",
+   "images": [
+    "https://storage.bhol.co.il/media/Storage/2a801b74-faa4-4fc8-aa89-90abe05560d0_tumb_1200X627.jpg"
+   ],
+   "published": "2026-12-20T13:28:00+02:00",
+   "batch": 1797919144255,
+   "tags": [
+    "גיוס",
+    "ישיבות",
+    "ועדה"
+   ],
+   "others": []
+  },
+  {
+   "id": "n7318b516eb",
+   "region": "world",
+   "cat": "sec",
+   "dramatic": true,
+   "top": 1,
+   "title": "משמרות המהפכה: תקפנו בטילים סוללת פטריוט אמריקנית בכווית",
+   "summary": "משמרות המהפכה הודיעו שתקפו בטילי קרקע-קרקע אתר פטריוט אמריקני בבסיס עלי אל-סאלם בכווית. צבא כווית אמר שמערכות ההגנה פעלו נגד איומי טילים וכטב\"מים, ואזעקות נשמעו ברחבי המדינה.",
+   "detail": "איראן הציגה את התקיפה כתגובה להפרת המרחב האווירי שלה ול\"חדירה כושלת\" של ארה\"ב באזור ג'אסק שבדרום המדינה, ואמרה שתגיב על כל פגיעה בריבונותה.\nכווית לא ציינה את מקור האיום ולא מסרה פרטים על נזק או נפגעים. הפגיעה בסוללה לא אומתה באופן עצמאי.\nזו הפעם השנייה החודש שמשמרות המהפכה תוקפים את אותו בסיס, שממנו לטענתם מופעלים כטב\"מים אמריקניים. התקיפה באה אחרי תקיפה אמריקנית ברכב בעיראק שבה נהרגו לוחמי מיליציה פרו-איראנית, ובצל המלחמה שפתחו ארה\"ב וישראל נגד איראן בפברואר.",
+   "source": "Reuters / Korea Times",
+   "url": "https://www.koreatimes.co.kr/world/20261222/irans-revolutionary-guards-say-they-struck-us-patriot-system-at-kuwait-airbase",
+   "image": "https://newsimg.koreatimes.co.kr/2026/12/22/5ef051ae-7af3-4215-9d75-b02cba1c03ac.jpg",
+   "images": [
+    "https://newsimg.koreatimes.co.kr/2026/12/22/5ef051ae-7af3-4215-9d75-b02cba1c03ac.jpg"
+   ],
+   "published": "2026-12-21T23:39:00+00:00",
+   "batch": 1797919144255,
+   "tags": [
+    "איראן",
+    "כווית",
+    "משמרות המהפכה",
+    "ארה\"ב"
+   ],
+   "others": [
+    {
+     "source": "Gulf News",
+     "url": "https://gulfnews.com/world/gulf/kuwait/iran-claims-missile-strike-on-us-patriot-system-in-kuwait-after-alleged-jask-attack-1.500792062",
+     "line": "הרקע: התקיפה האמריקנית הנטענת ליד ג'אסק"
+    },
+    {
+     "source": "i24NEWS",
+     "url": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-22",
+     "line": "עדכונים חיים: יירוטים ואזעקות בכווית"
+    }
+   ]
+  },
+  {
+   "id": "nbbd3409830",
+   "region": "world",
+   "cat": "econ",
+   "dramatic": false,
+   "top": 4,
+   "title": "אסיה ננעלה בירידות אחרי הגבלות השבבים; SK הייניקס צנחה 4.5%",
+   "summary": "מניות השבבים באסיה ירדו אחרי שהקונגרס האמריקני קידם הגבלות על ייצוא שבבי AI לסין. מדד קוספי הקוריאני ירד ב-1.7%.",
+   "detail": "SK הייניקס ירדה ב-4.5% וסמסונג ב-3.3%. ניקיי היפני ירד ב-0.2% והטאייקס הטאיוואני ב-1.1%, בעוד האנג סנג עלה ב-0.2%.\nבוול סטריט רשם S&P 500 עלייה רביעית ברציפות, אך מניית אנתרופיק ירדה ב-4.2% ביום הראשון שלה במדד נאסד\"ק 100. תשואת האג\"ח ל-10 שנים עלתה ל-5.01%, וחבית ברנט ירדה ל-90.2 דולר.\nלדברי האנליסט סטיבן אינס, הגישה המחמירה של וושינגטון כלפי שאיפות ה-AI של סין מוסיפה שכבה נוספת של אי-ודאות מסחרית.",
+   "source": "AP",
+   "url": "https://www.lanacion.com.ar/usa/asian-shares-mostly-fall-after-us-approves-chip-exports-controls-on-china-nid22122026/",
+   "image": "https://www.lanacion.com.ar/resizer/v2/guerra-comercial-de-aranceles-entre-estados-WXF6GODMQ5FIND7SJ5AICSVSPQ.JPG?auth=3e766dcc170918f0a54faaa1152b0c347bbf823d25d7e914d72dee8cf63b49cd&width=1200&height=800&quality=70&smart=true",
+   "images": [
+    "https://www.lanacion.com.ar/resizer/v2/guerra-comercial-de-aranceles-entre-estados-WXF6GODMQ5FIND7SJ5AICSVSPQ.JPG?auth=3e766dcc170918f0a54faaa1152b0c347bbf823d25d7e914d72dee8cf63b49cd&width=1200&height=800&quality=70&smart=true"
+   ],
+   "published": "2026-12-22T04:21:00+00:00",
+   "batch": 1797919144255,
+   "tags": [
+    "שבבים",
+    "אסיה",
+    "סין",
+    "בורסה"
+   ],
+   "others": []
+  },
+  {
+   "id": "na08ccc02e5",
+   "region": "world",
+   "cat": "sec",
+   "dramatic": false,
+   "top": 5,
+   "title": "לראשונה מזה 65 שנה: הסנאט לא קידם את תקציב הביטחון, כולל סעיפי ישראל",
+   "summary": "הסנאט הצביע 56 מול 42 בעד קידום חוק תקציב הביטחון לשנת 2027, ארבעה קולות פחות מהנדרש. הסעיפים על כיפת ברזל, נגד רחפנים ואיתור מנהרות נדחים לקונגרס הבא.",
+   "detail": "הקונגרס העביר את חוק תקציב הביטחון (NDAA) בכל אחת מ-65 השנים האחרונות, ולכן הכישלון חסר תקדים. גם בבית הנבחרים הגרסה לא קודמה.\nחלק מסעיפי ישראל הוסרו עוד לפני ההצבעה. הקונגרס החדש, ברוב דמוקרטי, ייכנס לתפקידו בינואר.\nטראמפ כתב ברשת שלו שהכישלון הוא \"ניצחון\" לאיראן.",
+   "source": "JTA",
+   "url": "https://www.jta.org/2026/12/21/politics/senate-fails-to-advance-defense-bill-leaving-israeli-provisions-to-next-congress",
+   "image": "https://www.jta.org/wp-content/uploads/2026/12/12-21-2026-Iron-Dome-scaled.jpg",
+   "images": [
+    "https://www.jta.org/wp-content/uploads/2026/12/12-21-2026-Iron-Dome-scaled.jpg",
+    "https://www.jta.org/wp-content/uploads/2026/12/12-21-2026-Iron-Dome-2160x1200.jpg"
+   ],
+   "published": "2026-12-21T19:19:00+00:00",
+   "batch": 1797919144255,
+   "tags": [
+    "סנאט",
+    "תקציב ביטחון",
+    "כיפת ברזל"
+   ],
+   "others": []
+  },
+  {
+   "id": "n7682ad0443",
+   "region": "world",
+   "cat": "sec",
+   "dramatic": false,
+   "top": null,
+   "title": "ראש המודיעין הרוסי: אירופה נערכת למלחמה כוללת ברוסיה עד 2030",
+   "summary": "סרגיי נרישקין, ראש שירות הביון החיצוני של רוסיה, טען שהאליטות באירופה מצפות להיות מוכנות לעימות רחב היקף עם רוסיה עד 2030.",
+   "detail": "נרישקין טען גם שתוכנית החימוש מחדש של מערב אירופה נכשלת, והסתמך לדבריו על מידע מודיעיני על שיחות שהודלפו בין בריטניה לצרפת.\nהדברים נאמרים על רקע המשך המלחמה באוקראינה והתקיפות האוקראיניות על גשר קרץ' לקרים.",
+   "source": "The Standard (Reuters)",
+   "url": "https://www.thestandard.com.hk/world/article/352006/Europe-prepares-for-possible-full-scale-war-with-Russia-by-2030-Russian-spy-chief-says",
+   "image": "",
+   "images": [],
+   "published": "2026-12-21T18:00:00+00:00",
+   "batch": 1797919144255,
+   "tags": [
+    "רוסיה",
+    "אירופה",
+    "נרישקין"
+   ],
+   "others": []
+  },
+  {
+   "id": "ndeea58bb66",
+   "region": "world",
+   "cat": "flash",
+   "dramatic": false,
+   "top": null,
+   "title": "דלהי: אוטובוס חשמלי איבד שליטה, לפחות 7 הרוגים",
+   "summary": "אוטובוס חשמלי של חברת התחבורה של דלהי פגע בהולכי רגל ובכלי רכב ליד סנגם ויהאר שבדרום העיר. לפחות שבעה בני אדם נהרגו וכ-36 נפצעו.",
+   "detail": "התאונה אירעה ביום שני, כשהאוטובוס איבד שליטה ופגע בשורת כלי רכב ובהולכי רגל.\nבדלהי אירעו בשנים האחרונות כמה תאונות קטלניות של אוטובוסים חשמליים של החברה העירונית, והן מעוררות שאלות על בטיחות הצי.",
+   "source": "The Standard",
+   "url": "https://www.thestandard.com.hk/world/article/351996/At-least-seven-die-in-Delhi-electric-bus-crash",
+   "image": "",
+   "images": [],
+   "published": "2026-12-21T14:00:00+00:00",
+   "batch": 1797919144255,
+   "tags": [
+    "הודו",
+    "דלהי",
+    "תאונה"
+   ],
+   "others": []
+  },
+  {
+   "id": "n158bf66b61",
+   "region": "world",
+   "cat": "flash",
+   "dramatic": false,
+   "top": null,
+   "title": "לבנון: הוגש כתב האישום על הפיצוץ בנמל ביירות",
+   "summary": "שופט לבנוני הגיש את כתב האישום שהמתינו לו שנים על הפיצוץ בנמל ביירות ב-2020, שבו נהרגו יותר מ-220 בני אדם. בלבנון רואים בכך צעד גדול לעבר מיצוי הדין.",
+   "detail": "החקירה, בראשות השופט טארק ביטאר, נתקלה במשך שנים בחסימות פוליטיות ומשפטיות. החודש זימן השופט כ-30 בכירים, ובהם ראש ממשלה לשעבר ושרים.\nבפיצוץ, שנגרם מכמות גדולה של אמוניום חנקתי שאוחסנה בנמל, נפצעו אלפים ונהרסו שכונות שלמות בעיר.",
+   "source": "The Standard",
+   "url": "https://www.thestandard.com.hk/world/article/352008/Lebanese-Judge-Issues-Long-awaited-Indictment-over-2020-Port-Blast",
+   "image": "",
+   "images": [],
+   "published": "2026-12-21T17:00:00+00:00",
+   "batch": 1797919144255,
+   "tags": [
+    "לבנון",
+    "ביירות",
+    "משפט"
+   ],
+   "others": []
+  },
+  {
+   "id": "nee62c0a023",
+   "region": "world",
+   "cat": "tech",
+   "dramatic": false,
+   "top": null,
+   "title": "OpenAI: 51 מודלים בשנה אחת; GPT-Ada ו-GPT-6.2 Cyber רק למוזמנים",
+   "summary": "OpenAI השיקה שני מודלים חדשים שזמינים רק ללקוחות שנבחרו: GPT-6.2 Cyber לאבטחת סייבר ו-GPT-Ada למחקר מדעי. בכך הגיעה ל-51 מודלים ב-2026, כמעט אחד בשבוע.",
+   "detail": "GPT-6.2 Cyber זמין בהגשת בקשה בלבד, ללקוחות תוכנית Daybreak Red ודרך Amazon Bedrock. הוא מחליף את GPT-6 Cyber שיצא בנובמבר.\nGPT-Ada, הקרוי על שם עדה לאבלייס, הוא המודל הראשון בתוכנית חדשה בשם Voyager, ונבדק בתכנון שבבים, פיתוח משחקים וקוסמולוגיה.\nמבין 51 המודלים, 19 כלליים, 13 ייעודיים ו-19 מולטימודליים. המגמה של מודלים חזקים בגישה מוגבלת משקפת חשש מניצול לרעה של יכולות סייבר.",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Screenshot-2026-12-21-at-15056-PM.png?resize=1200,600",
+   "images": [
+    "https://fortune.com/img-assets/wp-content/uploads/2026/12/Screenshot-2026-12-21-at-15056-PM.png?resize=1200,600"
+   ],
+   "published": "2026-12-21T20:30:00+00:00",
+   "batch": 1797919144255,
+   "tags": [
+    "OpenAI",
+    "בינה מלאכותית",
+    "סייבר"
+   ],
+   "others": []
+  },
+  {
+   "id": "nf8c7ea4f11",
+   "region": "world",
+   "cat": "tech",
+   "dramatic": false,
+   "top": null,
+   "title": "יפן: פלסטיק שנוצר תוך שניות מפחמן דו-חמצני",
+   "summary": "חוקרים מ-RIKEN ומאוניברסיטת טוקיו יצרו פלסטיק מפחמן דו-חמצני בטמפרטורת החדר, בלי זרז, תוך שניות. החומר גם ניתן למחזור ולשימוש חוזר.",
+   "detail": "הצוות בהובלת פרופ' טקוזו איידה פרסם את המחקר בכתב העת Science. כשנחשפה תערובת נוזלית ל-CO2 טהור, היא התמצקה בתוך שניות בלחץ ובטמפרטורה רגילים.\nפלסטיק נוצר גם מאוויר רגיל, שמכיל כ-0.045% פחמן דו-חמצני, בתוך כמה שעות בכלי סגור.\nטיפול בסידן הידרוקסידי משחרר את חומרי הגלם, שאפשר להשתמש בהם שוב. השיטה עשויה לשלב לכידת פחמן עם ייצור חומרים.",
+   "source": "Japan.co.jp",
+   "url": "https://japan.co.jp/e/reports/japan-riken-carbon-dioxide-supramolecular-plastic-recycling-breakthrough-2026.html",
+   "image": "https://japan.co.jp/images/japan-riken-carbon-dioxide-supramolecular-plastic-recycling-breakthrough-2026.jpg",
+   "images": [
+    "https://japan.co.jp/images/japan-riken-carbon-dioxide-supramolecular-plastic-recycling-breakthrough-2026.jpg"
+   ],
+   "published": "2026-12-22T00:00:00+09:00",
+   "batch": 1797919144255,
+   "tags": [
+    "מדע",
+    "פחמן דו-חמצני",
+    "פלסטיק",
+    "יפן"
+   ],
+   "others": []
+  },
+  {
+   "id": "n525963e97e",
+   "region": "world",
+   "cat": "tech",
+   "dramatic": false,
+   "top": null,
+   "title": "Science: מהפכת ה-AI במתמטיקה היא פריצת הדרך של 2026",
+   "summary": "כתב העת Science בחר בהשפעת הבינה המלאכותית על המתמטיקה כפריצת הדרך של השנה. עם זאת הוא מציין שהוכחות שיצרה AI עדיין לא עברו אימות עצמאי מלא.",
+   "detail": "בנובמבר הודיע המתמטיקאי לבנט אלפוגה על הוכחה להשערת רימן שנעזרה ב-Claude, ויום לאחר מכן אימתה מערכת Lean את הטענה ואת ההוכחה, אם כי רק להשערה עצמה ולא לגרסה המוכללת.\nב-4 בדצמבר פרסמה OpenAI שישה כתבי יד על השערת פואנקרה החלקה בארבעה ממדים, שעדיין לא נבדקו במלואם בידי מתמטיקאים חיצוניים.\nבין המקומות הבאים ברשימה נכללו גם הישגים סיניים. השאלה הגדולה כעת היא אם קצב האימות יצליח להדביק את קצב ההכרזות.",
+   "source": "Machine Herald",
+   "url": "https://machineherald.io/article/2026-12/21-science-names-ais-math-claims-the-2026-breakthrough-of-the-year-as-verification-trails-the-pace-of-announcements/",
+   "image": "https://machineherald.io/og/2026-12/21-science-names-ais-math-claims-the-2026-breakthrough-of-the-year-as-verification-trails-the-pace-of-announcements.png",
+   "images": [
+    "https://machineherald.io/og/2026-12/21-science-names-ais-math-claims-the-2026-breakthrough-of-the-year-as-verification-trails-the-pace-of-announcements.png"
+   ],
+   "published": "2026-12-21T12:15:00+00:00",
+   "batch": 1797919144255,
+   "tags": [
+    "מתמטיקה",
+    "בינה מלאכותית",
+    "Science"
+   ],
+   "others": []
+  },
+  {
+   "id": "nc824708fed",
+   "region": "world",
+   "cat": "jew",
+   "dramatic": false,
+   "top": null,
+   "title": "ארה\"ב אוסרת כניסת פעילי Palestine Action שפרצו למפעל אלביט",
+   "summary": "משרד החוץ האמריקני הטיל הגבלות ויזה על ארבעה חברי הארגון הבריטי Palestine Action. הם הורשעו בפריצה למפעל של אלביט בבריטניה ב-2024.",
+   "detail": "לפי התקשורת הבריטית, הפריצה גרמה לנזק של יותר מ-1.2 מיליון ליש\"ט. ביוני גזר בית משפט בריטי את דינם של ארבעת הפעילים, והם ערערו.\nארה\"ב הכריזה על הארגון כארגון טרור באוגוסט, ובריטניה הוציאה אותו מחוץ לחוק ביולי 2025. מייסדת הארגון כינתה את ההחלטה \"תרגיל ציני\" להשפיע על הערעור.",
+   "source": "JTA",
+   "url": "https://www.jta.org/2026/12/21/united-states/us-bars-entry-to-far-left-terrorists-who-broke-into-israeli-defense-firm",
+   "image": "https://www.jta.org/wp-content/uploads/2026/12/Palestine-Action.jpeg",
+   "images": [
+    "https://www.jta.org/wp-content/uploads/2026/12/Palestine-Action.jpeg"
+   ],
+   "published": "2026-12-21T23:19:00+00:00",
+   "batch": 1797919144255,
+   "tags": [
+    "ארה\"ב",
+    "Palestine Action",
+    "אלביט"
+   ],
+   "others": []
+  },
+  {
+   "id": "nfbb9f9a612",
+   "region": "world",
+   "cat": "flash",
+   "dramatic": false,
+   "top": null,
+   "title": "עזה: תינוקת רביעית מתה מקור החורף",
+   "summary": "משרד הבריאות בעזה דיווח שתינוקת בת 38 ימים מתה מהיפותרמיה בבית החולים רנתיסי. זהו התינוק הרביעי שמת מקור מאז תחילת החורף.",
+   "detail": "יום קודם מת תינוק בן 33 ימים אחרי שישה ימים בטיפול נמרץ בבית החולים נאצר בחאן יונס.\nמזג האוויר הקר והמחסור במחסה מתאים מחריפים את המצב ההומניטרי ברצועה.",
+   "source": "Taipei Times",
+   "url": "https://www.taipeitimes.com/News/world/archives/2026/12/22/2003869914",
+   "image": "",
+   "images": [],
+   "published": "2026-12-21T19:00:00+00:00",
+   "batch": 1797919144255,
+   "tags": [
+    "עזה",
+    "חורף"
    ],
    "others": []
   }
